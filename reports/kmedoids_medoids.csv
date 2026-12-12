@@ -1,0 +1,5 @@
+Tenure in Months,Contract,Monthly Charge,Internet Type,Avg Monthly GB Download,Number of Services,Number of Referrals,Age,Churn,segment
+14,Month-to-Month,80.05,Fiber Optic,21,5,0,51,0,New month-to-month fiber customers (at risk)
+58,Two Year,94.35,Fiber Optic,23,8,2,54,0,Loyal premium customers
+27,Month-to-Month,71.6,Cable,59,7,1,30,0,Young heavy data users
+30,One Year,20.7,No internet,0,1,2,45,0,Basic phone-only customers

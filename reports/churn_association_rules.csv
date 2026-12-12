@@ -1,0 +1,11 @@
+,antecedents,support,confidence,lift
+1,"Age=60+, Contract=Month-to-Month, Internet=Fiber Optic, TechSupport=No",0.05707794973732784,0.7657142857142857,2.885460521287166
+2,"Contract=Month-to-Month, Dependents=No, Internet=Fiber Optic, Tenure=0-12m",0.08405509016044299,0.7599486521181001,2.8637337382920163
+3,"Age=60+, Contract=Month-to-Month, Internet=Fiber Optic, Payment=Bank Withdrawal",0.05012068720715604,0.7591397849462365,2.8606856636577542
+4,"Contract=Month-to-Month, Internet=Fiber Optic, PaperlessBilling=Yes, Tenure=0-12m",0.07099247479767144,0.7575757575757575,2.8547918997357193
+5,"Contract=Month-to-Month, Internet=Fiber Optic, Payment=Bank Withdrawal, Tenure=0-12m",0.07042453499929008,0.7572519083969466,2.853571530679344
+6,"Age=60+, Contract=Month-to-Month, Dependents=No, Internet=Fiber Optic",0.060201618628425387,0.7571428571428571,2.8531605900787276
+7,"Age=60+, Contract=Month-to-Month, Internet=Fiber Optic, OnlineSecurity=No",0.05551611529177907,0.7562862669245648,2.84993267948085
+8,"Age=60+, Contract=Month-to-Month, Internet=Fiber Optic, PaperlessBilling=Yes",0.05452222064461167,0.7559055118110237,2.8484978703504757
+9,"Age=60+, Contract=Month-to-Month, PaperlessBilling=Yes, Payment=Bank Withdrawal",0.0539542808462303,0.753968253968254,2.841197652594121
+10,"Age=60+, Contract=Month-to-Month, OnlineSecurity=No, Payment=Bank Withdrawal",0.0569359647877325,0.7537593984962406,2.840410617233292

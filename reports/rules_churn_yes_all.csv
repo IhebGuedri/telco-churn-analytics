@@ -1,0 +1,626 @@
+antecedents,support,confidence,lift
+"Age=60+, Contract=Month-to-Month, Internet=Fiber Optic, TechSupport=No",0.05707794973732784,0.7657142857142857,2.885460521287166
+"Contract=Month-to-Month, Dependents=No, Internet=Fiber Optic, Tenure=0-12m",0.08405509016044299,0.7599486521181001,2.8637337382920163
+"Age=60+, Contract=Month-to-Month, Internet=Fiber Optic, Payment=Bank Withdrawal",0.05012068720715604,0.7591397849462365,2.8606856636577542
+"Contract=Month-to-Month, Internet=Fiber Optic, PaperlessBilling=Yes, Tenure=0-12m",0.07099247479767144,0.7575757575757575,2.8547918997357193
+"Contract=Month-to-Month, Internet=Fiber Optic, Payment=Bank Withdrawal, Tenure=0-12m",0.07042453499929008,0.7572519083969466,2.853571530679344
+"Age=60+, Contract=Month-to-Month, Dependents=No, Internet=Fiber Optic",0.060201618628425387,0.7571428571428571,2.8531605900787276
+"Age=60+, Contract=Month-to-Month, Internet=Fiber Optic, OnlineSecurity=No",0.05551611529177907,0.7562862669245648,2.84993267948085
+"Age=60+, Contract=Month-to-Month, Internet=Fiber Optic, PaperlessBilling=Yes",0.05452222064461167,0.7559055118110237,2.8484978703504757
+"Age=60+, Contract=Month-to-Month, PaperlessBilling=Yes, Payment=Bank Withdrawal",0.0539542808462303,0.753968253968254,2.841197652594121
+"Age=60+, Contract=Month-to-Month, OnlineSecurity=No, Payment=Bank Withdrawal",0.0569359647877325,0.7537593984962406,2.840410617233292
+"Contract=Month-to-Month, Internet=Fiber Optic, OnlineSecurity=No, Tenure=0-12m",0.08149936106772682,0.7522935779816514,2.834886928691691
+"Age=60+, Contract=Month-to-Month, Dependents=No, Payment=Bank Withdrawal",0.061763453073974156,0.7512953367875648,2.831125231136874
+"Contract=Month-to-Month, Internet=Fiber Optic, TechSupport=No, Tenure=0-12m",0.08064745137015476,0.743455497382199,2.8015821658977136
+"Age=60+, Contract=Month-to-Month, Payment=Bank Withdrawal, TechSupport=No",0.059065739031662644,0.7428571428571429,2.799327371397997
+"Age=60+, Contract=Month-to-Month, Internet=Fiber Optic, UnlimitedData=Yes",0.05310237114865824,0.7420634920634921,2.7963366370268457
+"Age=60+, Contract=Month-to-Month, PaperlessBilling=Yes, TechSupport=No",0.061195513275592785,0.7418244406196214,2.795435813421077
+"Contract=Month-to-Month, Internet=Fiber Optic, Tenure=0-12m, UnlimitedData=Yes",0.07610393298310379,0.7403314917127072,2.7898098962721223
+"Internet=Fiber Optic, PaperlessBilling=Yes, Payment=Bank Withdrawal, Tenure=0-12m",0.058071844384495246,0.7396021699819169,2.787061574736565
+"Age=60+, Contract=Month-to-Month, OnlineSecurity=No, PaperlessBilling=Yes",0.06005963367883004,0.7369337979094077,2.7770062807254994
+"Age=60+, Contract=Month-to-Month, Payment=Bank Withdrawal, UnlimitedData=Yes",0.05381229589663496,0.7359223300970874,2.773194740970458
+"Dependents=No, Internet=Fiber Optic, PaperlessBilling=Yes, Tenure=0-12m",0.06843674570495527,0.7358778625954198,2.773027172958556
+"Age=60+, Contract=Month-to-Month, Dependents=No, PaperlessBilling=Yes",0.06502910691466704,0.7351524879614766,2.7702937253679396
+"Age=60+, Contract=Month-to-Month, Internet=Fiber Optic",0.06218940792276019,0.7336683417085427,2.764700979482753
+"Contract=Month-to-Month, Internet=Fiber Optic, Tenure=0-12m",0.08732074400113587,0.733015494636472,2.762240839339043
+"Dependents=No, Internet=Fiber Optic, OnlineSecurity=No, Tenure=0-12m",0.07908561692460599,0.7328947368421053,2.761785784686435
+"Dependents=No, Internet=Fiber Optic, Payment=Bank Withdrawal, Tenure=0-12m",0.06801079085616925,0.7324159021406728,2.7599813797628454
+"Internet=Fiber Optic, OnlineSecurity=No, Payment=Bank Withdrawal, Tenure=0-12m",0.06630697146102513,0.7308294209702659,2.754003002618289
+"Contract=Month-to-Month, Internet=Fiber Optic, Referrals=No, Tenure=0-12m",0.06744285105778787,0.7296466973886327,2.749546115413665
+"Internet=Fiber Optic, OnlineSecurity=No, PaperlessBilling=Yes, Tenure=0-12m",0.06659094136021582,0.7293934681181959,2.74859186514524
+"Dependents=No, Internet=Fiber Optic, Tenure=0-12m, UnlimitedData=Yes",0.07369018883998296,0.7258741258741259,2.735329838700625
+"Internet=Fiber Optic, PaperlessBilling=Yes, TechSupport=No, Tenure=0-12m",0.06531307681385773,0.7255520504731862,2.734116153816292
+"Age=60+, Contract=Month-to-Month, Dependents=No, TechSupport=No",0.07241232429362487,0.7254623044096729,2.733777961453893
+"Internet=Fiber Optic, PaperlessBilling=Yes, Tenure=0-12m, UnlimitedData=Yes",0.0619054380235695,0.7254575707154742,2.7337601233542452
+"Age=60+, Contract=Month-to-Month, Dependents=No, UnlimitedData=Yes",0.06630697146102513,0.7240310077519378,2.7283843700357933
+"Internet=Fiber Optic, Payment=Bank Withdrawal, TechSupport=No, Tenure=0-12m",0.06630697146102513,0.7229102167182662,2.72416086481902
+"Age=60+, Contract=Month-to-Month, TechSupport=No, UnlimitedData=Yes",0.0628993326707369,0.7226753670473083,2.7232758748604557
+"Age=60+, Contract=Month-to-Month, OnlineSecurity=No, UnlimitedData=Yes",0.06034360357802073,0.7215619694397284,2.719080230478334
+"Age=60+, Contract=Month-to-Month, Payment=Bank Withdrawal",0.0638932273179043,0.721153846153846,2.7175422891715018
+"Age=60+, Contract=Month-to-Month, Dependents=No, OnlineSecurity=No",0.07028255004969473,0.7205240174672489,2.7151688897923134
+"Dependents=No, Internet=Fiber Optic, TechSupport=No, Tenure=0-12m",0.07766576742865257,0.7197368421052631,2.7122025569541828
+"Internet=Fiber Optic, Payment=Bank Withdrawal, Tenure=0-12m, UnlimitedData=Yes",0.0619054380235695,0.7194719471947195,2.7112043467589135
+"Age=60+, Contract=Month-to-Month, PaperlessBilling=Yes, UnlimitedData=Yes",0.056651994888541814,0.7189189189189189,2.709120356311367
+"Internet=Fiber Optic, OnlineSecurity=No, TechSupport=No, Tenure=0-12m",0.07624591793269914,0.7188755020080321,2.708956747267292
+"Internet=Fiber Optic, OnlineSecurity=No, Tenure=0-12m, UnlimitedData=Yes",0.07099247479767144,0.7173601147776183,2.7032462752160327
+"Age=60+, Contract=Month-to-Month, OnlineSecurity=No, TechSupport=No",0.0668749112594065,0.7168949771689498,2.7014934853937467
+"Charge=medium, Contract=Month-to-Month, Internet=Fiber Optic, Tenure=0-12m",0.05068862700553741,0.7140000000000001,2.690584269662921
+"Internet=Fiber Optic, PaperlessBilling=Yes, Tenure=0-12m",0.07113445974726679,0.7136752136752137,2.68936036913565
+"Dependents=No, Internet=Fiber Optic, Tenure=0-12m",0.08433906005963368,0.7130852340936374,2.6871371341473984
+"Internet=Fiber Optic, Payment=Bank Withdrawal, Tenure=0-12m",0.07056651994888542,0.7120343839541549,2.6831771889722376
+"Internet=Fiber Optic, PaperlessBilling=Yes, Referrals=No, Tenure=0-12m",0.0539542808462303,0.7116104868913857,2.6815798069427657
+"Internet=Fiber Optic, Payment=Bank Withdrawal, Referrals=No, Tenure=0-12m",0.05452222064461167,0.7111111111111111,2.679697996551929
+"Internet=Fiber Optic, OnlineSecurity=No, Tenure=0-12m",0.0817833309669175,0.7084870848708487,2.669809812062807
+"Internet=Fiber Optic, OnlineSecurity=No, Referrals=No, Tenure=0-12m",0.06360925741871362,0.7077409162717221,2.666998006046944
+"Age=60+, Contract=Month-to-Month, PaperlessBilling=Yes",0.06730086610819253,0.707462686567164,2.6659495460099176
+"Internet=Fiber Optic, TechSupport=No, Tenure=0-12m, UnlimitedData=Yes",0.06999858015050404,0.7063037249283668,2.661582201535841
+"Internet=Fiber Optic, Referrals=No, TechSupport=No, Tenure=0-12m",0.06360925741871362,0.7021943573667713,2.64609676775504
+"Internet=Fiber Optic, Referrals=No, Tenure=0-12m, UnlimitedData=Yes",0.05920772398125799,0.7008403361344537,2.6409943752782006
+"Internet=Fiber Optic, TechSupport=No, Tenure=0-12m",0.08078943631975011,0.698159509202454,2.6308921473049134
+"Age=60+, Contract=Month-to-Month, Dependents=No",0.07908561692460599,0.6979949874686717,2.630272175891843
+"Internet=Fiber Optic, Tenure=0-12m, UnlimitedData=Yes",0.07638790288229448,0.6977950713359273,2.6295188268694143
+"Age=60+, Contract=Month-to-Month, Dependents=No, Referrals=No",0.05210847650149084,0.6977186311787072,2.6292307754904414
+"Age=60+, Contract=Month-to-Month, TechSupport=No",0.0751100383359364,0.6933158584534731,2.6126396956061053
+"Dependents=No, Internet=Fiber Optic, Referrals=No, Tenure=0-12m",0.06559704671304842,0.6926536731634183,2.610144366019237
+"Contract=Month-to-Month, PaperlessBilling=Yes, Payment=Bank Withdrawal, Tenure=0-12m",0.07709782763027119,0.6917197452229299,2.606625021725572
+"Charge=high, Contract=Month-to-Month, Dependents=No, OnlineSecurity=No",0.07837569217662928,0.69,2.6001444622792933
+"Internet=Fiber Optic, Tenure=0-12m",0.08760471390032656,0.6893854748603352,2.5978287316433066
+"Age=60+, Contract=Month-to-Month, UnlimitedData=Yes",0.0688627005537413,0.6889204545454546,2.59607638382217
+"Internet=Fiber Optic, Referrals=No, Tenure=0-12m",0.06772682095697856,0.6883116883116883,2.5937823546170256
+"Age=60+, Contract=Month-to-Month, OnlineSecurity=No",0.07255430924322022,0.6877523553162853,2.5916746059350437
+"Charge=high, Contract=Month-to-Month, Dependents=No, TechSupport=No",0.07624591793269914,0.685823754789272,2.5844070117607503
+"Dependents=No, PaperlessBilling=Yes, Payment=Bank Withdrawal, Tenure=0-12m",0.07354820389038762,0.6842800528401585,2.5785898406384353
+"PaperlessBilling=Yes, Payment=Bank Withdrawal, Tenure=0-12m, UnlimitedData=Yes",0.06701689620900185,0.6830680173661361,2.5740224966879057
+"Age=60+, Contract=Month-to-Month, Referrals=No",0.053244356098253585,0.6793478260869565,2.5600036057412705
+"Charge=high, Contract=Month-to-Month, OnlineSecurity=No, TechSupport=No",0.06772682095697856,0.676595744680851,2.549632867729927
+"Contract=Month-to-Month, Dependents=No, Payment=Bank Withdrawal, Tenure=0-12m",0.09385205168252166,0.6744897959183672,2.5416969677116423
+"Charge=high, Contract=Month-to-Month, Dependents=No, Payment=Bank Withdrawal",0.0748260684367457,0.6739130434782609,2.5395235768953404
+"Contract=Month-to-Month, Dependents=No, Internet=Fiber Optic, OnlineSecurity=No",0.1353116569643618,0.6725476358503882,2.5343782767759677
+"OnlineSecurity=No, PaperlessBilling=Yes, Payment=Bank Withdrawal, Tenure=0-12m",0.07170239954564817,0.6724367509986685,2.5339604265829974
+"Contract=Month-to-Month, Payment=Bank Withdrawal, Tenure=0-12m, UnlimitedData=Yes",0.08433906005963368,0.6711864406779661,2.529248850559077
+"PaperlessBilling=Yes, Payment=Bank Withdrawal, TechSupport=No, Tenure=0-12m",0.07113445974726679,0.6706827309236948,2.5273507083443456
+"Contract=Month-to-Month, Dependents=No, Internet=Fiber Optic, Payment=Bank Withdrawal",0.12168110180320886,0.6684867394695788,2.519075498172415
+"Contract=Month-to-Month, PaperlessBilling=Yes, Tenure=0-12m, UnlimitedData=Yes",0.08632684935396848,0.6673984632272228,2.5149745192666293
+"Contract=Month-to-Month, Dependents=No, Internet=Fiber Optic, TechSupport=No",0.13516967201476643,0.6671338472319551,2.5139773601148527
+"OnlineSecurity=No, Payment=Bank Withdrawal, Tenure=0-12m, UnlimitedData=Yes",0.0778077523782479,0.6666666666666666,2.5122168717674334
+"Charge=medium, Internet=Fiber Optic, Tenure=0-12m",0.05068862700553741,0.6660447761194029,2.5098733858795903
+"Charge=high, Contract=Month-to-Month, OnlineSecurity=No, Referrals=No",0.05012068720715604,0.6660377358490566,2.5098468558506712
+"Dependents=No, Payment=Bank Withdrawal, Tenure=0-12m, UnlimitedData=Yes",0.08093142126934545,0.6643356643356644,2.5034328966913235
+"Charge=high, Contract=Month-to-Month, Dependents=No, PaperlessBilling=Yes",0.07794973732784324,0.6638452237001209,2.5015847568325045
+"Dependents=No, PaperlessBilling=Yes, Tenure=0-12m, UnlimitedData=Yes",0.08263524066448956,0.6636259977194983,2.5007586420216295
+"Age=60+, Contract=Month-to-Month",0.08235127076529888,0.6628571428571428,2.4978613467859048
+"Contract=Month-to-Month, OnlineSecurity=No, Payment=Bank Withdrawal, Tenure=0-12m",0.09186426238818685,0.6622313203684749,2.4955030440637604
+"Contract=Month-to-Month, Dependents=No, PaperlessBilling=Yes, Tenure=0-12m",0.09782763027119125,0.6612284069097889,2.49172373989601
+"Payment=Bank Withdrawal, TechSupport=No, Tenure=0-12m, UnlimitedData=Yes",0.0778077523782479,0.661037394451146,2.491003942814029
+"Contract=Month-to-Month, Dependents=No, Internet=Fiber Optic, PaperlessBilling=Yes",0.1255146954422831,0.6606875934230193,2.489685778747097
+"Contract=Month-to-Month, Payment=Bank Withdrawal, TechSupport=No, Tenure=0-12m",0.09200624733778219,0.659877800407332,2.4866342152321237
+"Charge=high, Contract=Month-to-Month, OnlineSecurity=No, Payment=Bank Withdrawal",0.0668749112594065,0.6596638655462185,2.4858280390808005
+"Contract=Month-to-Month, Dependents=No, Tenure=0-12m, UnlimitedData=Yes",0.1079085616924606,0.6591500433651344,2.483891789952189
+"Charge=high, Contract=Month-to-Month, Payment=Bank Withdrawal, TechSupport=No",0.06531307681385773,0.6590257879656161,2.483423555185572
+"PaperlessBilling=Yes, TechSupport=No, Tenure=0-12m, UnlimitedData=Yes",0.07709782763027119,0.6589805825242718,2.4832532063769106
+"Charge=high, Contract=Month-to-Month, PaperlessBilling=Yes, TechSupport=No",0.0671588811585972,0.6578581363004173,2.4790234638650825
+"Contract=Month-to-Month, Dependents=No, Offer=Offer E, OnlineSecurity=No",0.052676416299872214,0.6578014184397163,2.4788097325152068
+"Contract=Month-to-Month, Internet=Fiber Optic, OnlineSecurity=No, TechSupport=No",0.12537271049268778,0.6574832464631423,2.4776107570036974
+"Contract=Month-to-Month, Internet=Fiber Optic, OnlineSecurity=No, Payment=Bank Withdrawal",0.1128780349282976,0.6570247933884298,2.475883156679888
+"OnlineSecurity=No, PaperlessBilling=Yes, Tenure=0-12m, UnlimitedData=Yes",0.07894363197501066,0.6564344746162928,2.4736586435112624
+"PaperlessBilling=Yes, Payment=Bank Withdrawal, Referrals=No, Tenure=0-12m",0.05949169388044867,0.6557120500782473,2.4709363128416775
+"Charge=high, Contract=Month-to-Month, OnlineSecurity=No, PaperlessBilling=Yes",0.06957262530171802,0.6550802139037434,2.4685553485950047
+"Charge=high, Contract=Month-to-Month, Dependents=No, UnlimitedData=Yes",0.07979554167258271,0.655011655011655,2.4682969963868837
+"Contract=Month-to-Month, Internet=Fiber Optic, Payment=Bank Withdrawal, TechSupport=No",0.11344597472667897,0.6533115290269829,2.4618903686126483
+"Contract=Month-to-Month, Internet=Fiber Optic, PaperlessBilling=Yes, TechSupport=No",0.11614368876899049,0.6528332003192339,2.460087870437862
+"Contract=Month-to-Month, OnlineSecurity=No, Tenure=0-12m, UnlimitedData=Yes",0.10350702825500498,0.6526410026857654,2.459363607231592
+"Charge=high, Contract=Month-to-Month, Dependents=No, Offer=No offer",0.05281840124946756,0.6526315789473685,2.459328095519698
+"Dependents=No, OnlineSecurity=No, Payment=Bank Withdrawal, Tenure=0-12m",0.08774669884992191,0.6525871172122492,2.459160549238026
+"Contract=Month-to-Month, Internet=Fiber Optic, OnlineSecurity=No, Referrals=No",0.09541388612807042,0.6517943743937924,2.4561732364127766
+"Contract=Month-to-Month, Internet=Fiber Optic, Referrals=No, TechSupport=No",0.0959818259264518,0.6506256015399422,2.451768920088717
+"Charge=medium, Contract=Month-to-Month, Internet=Fiber Optic, Payment=Bank Withdrawal",0.05367031094703961,0.6506024096385542,2.4516815254597843
+"Contract=Month-to-Month, Internet=Fiber Optic, Payment=Bank Withdrawal, Referrals=No",0.0837711202612523,0.6504961411245866,2.451281071129194
+"Contract=Month-to-Month, Internet=Fiber Optic, OnlineSecurity=No, PaperlessBilling=Yes",0.11656964361777651,0.6500395882818686,2.4495606314976994
+"Contract=Month-to-Month, Internet=Fiber Optic, PaperlessBilling=Yes, Payment=Bank Withdrawal",0.10563680249893512,0.6492146596858639,2.4464520321923695
+"PaperlessBilling=Yes, Payment=Bank Withdrawal, Tenure=0-12m",0.07766576742865257,0.6488730723606169,2.4451648200298686
+"Dependents=No, OnlineSecurity=No, Tenure=0-12m, UnlimitedData=Yes",0.09867953996876332,0.6477166821994408,2.4408071657199897
+"Contract=Month-to-Month, TechSupport=No, Tenure=0-12m, UnlimitedData=Yes",0.10208717875905154,0.6460017969451932,2.434344920216691
+"Contract=Month-to-Month, Dependents=No, Internet=Fiber Optic, UnlimitedData=Yes",0.13119409342609684,0.6457023060796646,2.433216341208709
+"OnlineSecurity=No, TechSupport=No, Tenure=0-12m, UnlimitedData=Yes",0.09441999148090302,0.6456310679611651,2.432947892803898
+"Charge=medium, Contract=Month-to-Month, Dependents=No, Internet=Fiber Optic",0.06517109186426238,0.6455696202531646,2.4327163378507426
+"Charge=medium, Contract=Month-to-Month, Internet=Fiber Optic, PaperlessBilling=Yes",0.05452222064461167,0.6453781512605042,2.43199482040007
+"Dependents=No, TechSupport=No, Tenure=0-12m, UnlimitedData=Yes",0.09683373562402385,0.6446124763705104,2.4291095083346734
+"Charge=medium, Contract=Month-to-Month, OnlineSecurity=No, Tenure=0-12m",0.05920772398125799,0.6445131375579598,2.428735167373307
+"Dependents=No, Payment=Bank Withdrawal, TechSupport=No, Tenure=0-12m",0.08717875905154053,0.6442812172088141,2.427861216052262
+"Contract=Month-to-Month, Dependents=No, Internet=Fiber Optic, Offer=No offer",0.08788868379951725,0.6427829698857737,2.422215332747728
+"Charge=medium, OnlineSecurity=No, TechSupport=No, Tenure=0-12m",0.055090160442993044,0.6423841059602649,2.420712283722924
+"Contract=Month-to-Month, OnlineSecurity=No, PaperlessBilling=Yes, Tenure=0-12m",0.09541388612807042,0.6418338108882522,2.418638592876383
+"Contract=Month-to-Month, PaperlessBilling=Yes, TechSupport=No, Tenure=0-12m",0.09356808178333097,0.6416747809152873,2.418039316204584
+"Charge=high, Contract=Month-to-Month, Dependents=No",0.09158029248899617,0.6411530815109344,2.4160733831361747
+"Contract=Month-to-Month, Payment=Bank Withdrawal, Referrals=No, Tenure=0-12m",0.07752378247905722,0.6408450704225352,2.414912697156723
+"Charge=high, Contract=Month-to-Month, OnlineSecurity=No, UnlimitedData=Yes",0.07014056510009939,0.6407263294422828,2.4144652425157824
+"Contract=Month-to-Month, Internet=Fiber Optic, PaperlessBilling=Yes, Referrals=No",0.0870367741019452,0.639874739039666,2.4112561728498485
+"Contract=Month-to-Month, Dependents=No, PaperlessBilling=Yes, Payment=Bank Withdrawal",0.12892233423257135,0.6389866291344124,2.407909485817906
+"Dependents=No, PaperlessBilling=Yes, TechSupport=No, Tenure=0-12m",0.08902456339628,0.6384928716904278,2.4060488471458976
+"Payment=Bank Withdrawal, Referrals=No, Tenure=0-12m, UnlimitedData=Yes",0.06630697146102513,0.6379781420765026,2.404109178515146
+"Dependents=No, OnlineSecurity=No, PaperlessBilling=Yes, Tenure=0-12m",0.09087036774101945,0.6374501992031872,2.4021197180246374
+"Charge=high, Contract=Month-to-Month, PaperlessBilling=Yes, Payment=Bank Withdrawal",0.06659094136021582,0.6372282608695652,2.4012833821853117
+"PaperlessBilling=Yes, Referrals=No, Tenure=0-12m, UnlimitedData=Yes",0.06758483600738321,0.6372155287817939,2.401235403536744
+"Contract=Month-to-Month, Payment=Bank Withdrawal, Tenure=0-12m",0.09981541956552606,0.6367753623188406,2.3995767131148176
+"Contract=Month-to-Month, Internet=Fiber Optic, Offer=No offer, TechSupport=No",0.08064745137015476,0.6367713004484304,2.3995614066657547
+"Charge=high, Contract=Month-to-Month, TechSupport=No, UnlimitedData=Yes",0.06843674570495527,0.6367239101717305,2.3993828246867293
+"Contract=Month-to-Month, Dependents=No, Payment=Bank Withdrawal, Referrals=Yes",0.052392446400681525,0.6362068965517241,2.397434549178059
+"Contract=Month-to-Month, Dependents=No, Internet=Fiber Optic",0.15178191111742156,0.635930993456276,2.396394856561023
+"OnlineSecurity=No, Payment=Bank Withdrawal, TechSupport=No, Tenure=0-12m",0.08618486440437313,0.6356020942408376,2.3951554573238196
+"Charge=medium, Contract=Month-to-Month, TechSupport=No, Tenure=0-12m",0.05934970893085333,0.6352583586626139,2.3938601498452594
+"Charge=medium, Contract=Month-to-Month, Internet=Fiber Optic, OnlineSecurity=No",0.06375124236830895,0.635077793493635,2.393179721549316
+"Contract=Month-to-Month, Dependents=No, Offer=Offer E, TechSupport=No",0.05068862700553741,0.6341030195381883,2.3895064561837662
+"Charge=high, Contract=Month-to-Month, Dependents=No, Referrals=No",0.05622604003975579,0.6336,2.3876109149277687
+"Contract=Month-to-Month, Internet=Fiber Optic, OnlineSecurity=No, UnlimitedData=Yes",0.12054522220644612,0.6326378539493294,2.38398523561537
+"Charge=high, Contract=Month-to-Month, OnlineSecurity=No",0.08050546642055942,0.6321070234113713,2.381984893465108
+"Contract=Month-to-Month, Internet=Fiber Optic, Offer=No offer, OnlineSecurity=No",0.08064745137015476,0.6318131256952169,2.380877391263463
+"Contract=Month-to-Month, Internet=Fiber Optic, Offer=No offer, Payment=Bank Withdrawal",0.07283827914241091,0.6317733990147784,2.3807276882081774
+"Charge=high, Contract=Month-to-Month, Referrals=No, UnlimitedData=Yes",0.050262672156751384,0.6310160427807486,2.377873723544576
+"Charge=high, Contract=Month-to-Month, TechSupport=No",0.07851767712622462,0.6305587229190421,2.3761503935360158
+"Contract=Month-to-Month, Internet=Fiber Optic, Offer=No offer, PaperlessBilling=Yes",0.07596194803350845,0.6301531213191991,2.374621954762503
+"Payment=Bank Withdrawal, Tenure=0-12m, UnlimitedData=Yes",0.08504898480761039,0.629863301787592,2.3735298204868966
+"Charge=medium, Contract=Month-to-Month, Internet=Fiber Optic, TechSupport=No",0.06588101661223911,0.6295793758480327,2.372459895183357
+"Charge=medium, Dependents=No, OnlineSecurity=No, Tenure=0-12m",0.05622604003975579,0.629570747217806,2.372427379697703
+"Contract=Month-to-Month, Referrals=No, Tenure=0-12m, UnlimitedData=Yes",0.09016044299304274,0.6293359762140733,2.371542686182835
+"Contract=Month-to-Month, PaperlessBilling=Yes, Referrals=No, Tenure=0-12m",0.08093142126934545,0.6291390728476821,2.370800690244101
+"Charge=high, Contract=Month-to-Month, Dependents=No, Internet=Fiber Optic",0.08661081925315917,0.6288659793814433,2.369771585223919
+"Contract=Month-to-Month, Dependents=No, OnlineSecurity=No, Payment=Bank Withdrawal",0.14241090444412893,0.6284461152882206,2.368189400735654
+"Referrals=No, TechSupport=No, Tenure=0-12m, UnlimitedData=Yes",0.08149936106772682,0.6280087527352297,2.3665412763585993
+"Contract=Month-to-Month, Internet=Fiber Optic, Payment=Bank Withdrawal, UnlimitedData=Yes",0.10904444128922335,0.6279640228945217,2.366372719767852
+"Charge=high, Contract=Month-to-Month, Payment=Bank Withdrawal, UnlimitedData=Yes",0.06772682095697856,0.6276315789473684,2.365119962828419
+"Contract=Month-to-Month, Internet=Fiber Optic, TechSupport=No, UnlimitedData=Yes",0.12097117705523215,0.6273932253313697,2.3642217688650806
+"Contract=Month-to-Month, Offer=No offer, Payment=Bank Withdrawal, Tenure=0-12m",0.054238250745420984,0.6272577996715928,2.363711440924038
+"Charge=medium, Contract=Month-to-Month, Dependents=No, Tenure=0-12m",0.0609115433764021,0.6271929824561403,2.3634671885706773
+"Contract=Month-to-Month, Dependents=No, Offer=Offer E",0.05636802498935113,0.627172195892575,2.363388858037135
+"Contract=Month-to-Month, Dependents=No, Offer=Offer E, Tenure=0-12m",0.05636802498935113,0.627172195892575,2.363388858037135
+"Contract=Month-to-Month, Dependents=No, PaperlessBilling=Yes, Referrals=Yes",0.051824506602300154,0.627147766323024,2.363296799471941
+"Contract=Month-to-Month, Internet=Fiber Optic, OnlineSecurity=No",0.13957120545222207,0.6261146496815286,2.3594036798860385
+"Contract=Month-to-Month, Internet=Fiber Optic, Referrals=No, UnlimitedData=Yes",0.09129632258980548,0.626095423563778,2.3593312296199507
+"Contract=Month-to-Month, Dependents=No, Internet=Fiber Optic, Referrals=No",0.10237114865824222,0.6253252385082394,2.35642892178359
+"Charge=medium, Contract=Month-to-Month, Internet=Fiber Optic, Referrals=No",0.05040465710634673,0.625,2.3552033172819686
+"Contract=Month-to-Month, Dependents=No, Payment=Bank Withdrawal, TechSupport=No",0.14340479909129633,0.624613481756339,2.353746790802512
+"Dependents=No, Payment=Bank Withdrawal, Tenure=0-12m",0.09470396138009371,0.6245318352059925,2.353439120040559
+"PaperlessBilling=Yes, Tenure=0-12m, UnlimitedData=Yes",0.08689478915234986,0.6244897959183673,2.3532807023290854
+"OnlineSecurity=No, Payment=Bank Withdrawal, Referrals=No, Tenure=0-12m",0.07198636944483884,0.6236162361623615,2.349988844992783
+"Contract=Month-to-Month, Internet=Fiber Optic, TechSupport=No",0.1399971603010081,0.6228679722046747,2.347169142984229
+"Contract=Month-to-Month, OnlineSecurity=No, PaperlessBilling=Yes, Payment=Bank Withdrawal",0.11997728240806474,0.6226971260132645,2.346525338957422
+"Dependents=No, Offer=No offer, Payment=Bank Withdrawal, Tenure=0-12m",0.050830611955132755,0.6226086956521739,2.3461921045897594
+"OnlineSecurity=No, Referrals=No, Tenure=0-12m, UnlimitedData=Yes",0.08220928581570354,0.6219119226638024,2.3435664373039913
+"Payment=Bank Withdrawal, Referrals=No, TechSupport=No, Tenure=0-12m",0.07212835439443419,0.6217870257037943,2.343095784928744
+"Contract=Month-to-Month, PaperlessBilling=Yes, Tenure=0-12m",0.10407496805338634,0.6211864406779661,2.3408325851765195
+"Charge=medium, Dependents=No, TechSupport=No, Tenure=0-12m",0.05580008519096976,0.6208530805687204,2.3395763758402874
+"Contract=Month-to-Month, Internet=Fiber Optic, Payment=Bank Withdrawal",0.1260826352406645,0.6205450733752621,2.33841570453824
+"Contract=Month-to-Month, PaperlessBilling=Yes, Payment=Bank Withdrawal, TechSupport=No",0.12068720715604146,0.6199854121079504,2.3363067188209174
+"Contract=Month-to-Month, Internet=Fiber Optic, Offer=No offer, Referrals=No",0.0609115433764021,0.619942196531792,2.3361438684715945
+"Dependents=No, Offer=No offer, PaperlessBilling=Yes, Tenure=0-12m",0.05352832599744427,0.6190476190476191,2.332772809498331
+"Charge=high, Contract=Month-to-Month, Internet=Fiber Optic, OnlineSecurity=No",0.0758199630839131,0.6187717265353418,2.3317331567621253
+"Contract=Month-to-Month, Dependents=No, OnlineSecurity=No, Referrals=Yes",0.05523214539258839,0.6184419713831478,2.330490532076784
+"Charge=high, Contract=Month-to-Month, Referrals=No",0.05821382933409058,0.6184012066365008,2.3303369172503343
+"Charge=high, Contract=Month-to-Month, Internet=Fiber Optic, TechSupport=No",0.074116143688769,0.6170212765957447,2.325136891954965
+"Contract=Month-to-Month, Internet=Fiber Optic, PaperlessBilling=Yes, UnlimitedData=Yes",0.11231009512991623,0.6165237724084178,2.3232621343351987
+"Contract=Month-to-Month, Offer=Offer E, OnlineSecurity=No, TechSupport=No",0.050830611955132755,0.6161790017211703,2.3219629262291077
+"Contract=Month-to-Month, Internet=Fiber Optic, Referrals=No",0.10592077239812579,0.6160198183319571,2.3213630714349778
+"Contract=Month-to-Month, Tenure=0-12m, UnlimitedData=Yes",0.11500780917222775,0.6159695817490495,2.321173763648237
+"Contract=Month-to-Month, Dependents=No, Payment=Bank Withdrawal, UnlimitedData=Yes",0.1360215817123385,0.615681233933162,2.3200871752762224
+"OnlineSecurity=No, Payment=Bank Withdrawal, Tenure=0-12m",0.09257418713616357,0.615675165250236,2.320064306504768
+"Dependents=No, PaperlessBilling=Yes, Tenure=0-12m",0.09867953996876332,0.6155890168290522,2.3197396712290073
+"OnlineSecurity=No, PaperlessBilling=Yes, TechSupport=No, Tenure=0-12m",0.08746272895073122,0.6147704590818364,2.3166550793544
+"Charge=medium, Contract=Month-to-Month, Internet=Fiber Optic, UnlimitedData=Yes",0.058071844384495246,0.6141141141141141,2.3141817580019826
+"Contract=Month-to-Month, Offer=No offer, PaperlessBilling=Yes, Tenure=0-12m",0.0569359647877325,0.6140888208269525,2.3140864446678577
+"Contract=Month-to-Month, Dependents=No, PaperlessBilling=Yes, TechSupport=No",0.148658242226324,0.6140762463343109,2.3140390598890055
+"Charge=medium, Contract=Month-to-Month, Internet=Fiber Optic",0.06815277580576459,0.6138107416879796,2.313038552010936
+"Contract=Month-to-Month, Internet=Fiber Optic, PaperlessBilling=Yes",0.13020019877892944,0.6133779264214047,2.311407563288364
+"Charge=high, Contract=Month-to-Month, Payment=Bank Withdrawal",0.07723981257986653,0.6133032694475761,2.311126231524493
+"Contract=Month-to-Month, Offer=Offer E, OnlineSecurity=No",0.055374130342183726,0.6132075471698113,2.310765518842686
+"Contract=Month-to-Month, Offer=Offer E, OnlineSecurity=No, Tenure=0-12m",0.055374130342183726,0.6132075471698113,2.310765518842686
+"Contract=Month-to-Month, Dependents=No, OnlineSecurity=No, PaperlessBilling=Yes",0.1489422121255147,0.6130917592051431,2.310329192125106
+"PaperlessBilling=Yes, Referrals=No, TechSupport=No, Tenure=0-12m",0.0738321737895783,0.6124852767962309,2.3080437691149567
+"OnlineSecurity=No, Tenure=0-12m, UnlimitedData=Yes",0.10450092290217237,0.6118038237738986,2.3054758324449267
+"Charge=high, Contract=Month-to-Month, PaperlessBilling=Yes, UnlimitedData=Yes",0.06999858015050404,0.61090458488228,2.3020872077720163
+"Dependents=No, Tenure=0-12m, UnlimitedData=Yes",0.10904444128922335,0.6095238095238096,2.2968839970445107
+"Payment=Bank Withdrawal, TechSupport=No, Tenure=0-12m",0.09257418713616357,0.6093457943925233,2.29621317812014
+"Dependents=No, Payment=Bank Withdrawal, Referrals=No, Tenure=0-12m",0.074116143688769,0.6091015169194866,2.2952926611364064
+"Offer=No offer, TechSupport=No, Tenure=0-12m, UnlimitedData=Yes",0.05679397983813716,0.60882800608828,2.294261983349254
+"Contract=Month-to-Month, Dependents=No, OnlineSecurity=No, UnlimitedData=Yes",0.1558994746556865,0.6086474501108647,2.2935815896901124
+"Contract=Month-to-Month, OnlineSecurity=No, Payment=Bank Withdrawal, UnlimitedData=Yes",0.12452080079511572,0.6086051353226926,2.293422133802955
+"Charge=high, Contract=Month-to-Month, Internet=Fiber Optic, Referrals=No",0.05551611529177907,0.6080870917573873,2.2914699771253497
+"Contract=Month-to-Month, Dependents=No, Referrals=Yes, TechSupport=No",0.05523214539258839,0.6078125,2.2904352260567147
+"Offer=No offer, Payment=Bank Withdrawal, TechSupport=No, Tenure=0-12m",0.050262672156751384,0.6072041166380789,2.2881426396372335
+"Age=30-59, Dependents=No, PaperlessBilling=Yes, Tenure=0-12m",0.05040465710634673,0.6068376068376068,2.2867615114806124
+"Contract=Month-to-Month, OnlineSecurity=No, Payment=Bank Withdrawal, TechSupport=No",0.1343177623171944,0.606799230275818,2.2866168961116027
+"OnlineSecurity=No, PaperlessBilling=Yes, Referrals=No, Tenure=0-12m",0.07468408348715036,0.6066897347174164,2.2862042812278025
+"Contract=Month-to-Month, Offer=No offer, Tenure=0-12m, UnlimitedData=Yes",0.06304131762033224,0.6065573770491803,2.285705514476927
+"TechSupport=No, Tenure=0-12m, UnlimitedData=Yes",0.10279710350702825,0.6063651591289783,2.2849811748236455
+"Dependents=No, Offer=Offer E, OnlineSecurity=No",0.05310237114865824,0.6061588330632091,2.2842036710883793
+"Dependents=No, Offer=Offer E, OnlineSecurity=No, Tenure=0-12m",0.05310237114865824,0.6061588330632091,2.2842036710883793
+"Charge=medium, OnlineSecurity=No, Tenure=0-12m, UnlimitedData=Yes",0.051114581854323445,0.6060606060606061,2.2838335197885757
+"Charge=high, Contract=Month-to-Month, PaperlessBilling=Yes",0.08036348147096407,0.6059957173447538,2.2835889979984487
+"Contract=Month-to-Month, Dependents=No, TechSupport=No, UnlimitedData=Yes",0.15646741445406787,0.6058273776800439,2.282954639379641
+"Contract=Month-to-Month, PaperlessBilling=Yes, Payment=Bank Withdrawal, Referrals=No",0.0900184580434474,0.6049618320610687,2.27969298191873
+"Charge=medium, Dependents=No, Internet=Fiber Optic, PaperlessBilling=Yes",0.05253443135027687,0.6045751633986928,2.278235888612623
+"Dependents=No, Offer=No offer, Tenure=0-12m, UnlimitedData=Yes",0.05934970893085333,0.6040462427745664,2.2762427436389894
+"Offer=No offer, OnlineSecurity=No, Payment=Bank Withdrawal, Tenure=0-12m",0.05040465710634673,0.6037414965986394,2.2750943609118335
+"Charge=medium, Dependents=No, Internet=Fiber Optic, Payment=Bank Withdrawal",0.051824506602300154,0.6033057851239669,2.273452458334991
+"Contract=Month-to-Month, Payment=Bank Withdrawal, TechSupport=No, UnlimitedData=Yes",0.1265085900894505,0.6028416779431663,2.2717035515001176
+"Contract=Month-to-Month, Dependents=No, PaperlessBilling=Yes, UnlimitedData=Yes",0.14127502484736618,0.6026650514839491,2.2710379655438486
+"Charge=medium, Contract=Month-to-Month, Referrals=No, Tenure=0-12m",0.051824506602300154,0.6023102310231023,2.269700886621567
+"Charge=medium, OnlineSecurity=No, Tenure=0-12m",0.05977566377963936,0.6022889842632332,2.2696208219186467
+"Dependents=No, PaperlessBilling=Yes, Referrals=No, Tenure=0-12m",0.07794973732784324,0.6019736842105262,2.2684326687505276
+"Contract=Month-to-Month, PaperlessBilling=Yes, Payment=Bank Withdrawal, UnlimitedData=Yes",0.11458185432344171,0.6017897091722595,2.2677393909578507
+"Contract=Month-to-Month, Internet=Fiber Optic, Offer=No offer, UnlimitedData=Yes",0.07894363197501066,0.6010810810810812,2.265069049788151
+"Offer=No offer, PaperlessBilling=Yes, TechSupport=No, Tenure=0-12m",0.051824506602300154,0.600328947368421,2.262234765283996
+"Charge=high, Contract=Month-to-Month, Internet=Fiber Optic, Payment=Bank Withdrawal",0.07241232429362487,0.6,2.2609951845906897
+"Age=30-59, Contract=Month-to-Month, Payment=Bank Withdrawal, Tenure=0-12m",0.0519664915518955,0.6,2.2609951845906897
+"Offer=No offer, OnlineSecurity=No, Tenure=0-12m, UnlimitedData=Yes",0.0569359647877325,0.5994020926756353,2.2587420752886564
+"Contract=Month-to-Month, Offer=No offer, PaperlessBilling=Yes, Payment=Bank Withdrawal",0.07723981257986653,0.5991189427312775,2.257675074187473
+"Age=30-59, OnlineSecurity=No, Tenure=0-12m, UnlimitedData=Yes",0.054238250745420984,0.5987460815047022,2.2562700117911274
+"Contract=Month-to-Month, OnlineSecurity=No, TechSupport=No, UnlimitedData=Yes",0.1449666335368451,0.5984759671746777,2.2552521331253366
+"Dependents=No, Referrals=No, Tenure=0-12m, UnlimitedData=Yes",0.0870367741019452,0.5980487804878049,2.2536423547221025
+"Charge=medium, Internet=Fiber Optic, OnlineSecurity=No, Payment=Bank Withdrawal",0.05068862700553741,0.5979899497487438,2.2534206613592307
+"PaperlessBilling=Yes, TechSupport=No, Tenure=0-12m",0.09413602158171235,0.5978358881875564,2.252840107279272
+"Contract=Month-to-Month, Dependents=No, Referrals=Yes, UnlimitedData=Yes",0.05466420559420702,0.5978260869565217,2.252803173052318
+"Contract=Month-to-Month, Internet=Fiber Optic, Offer=No offer",0.09101235269061479,0.5973904939422181,2.2511617168726814
+"Payment=Bank Withdrawal, Referrals=No, Tenure=0-12m",0.07794973732784324,0.5973884657236126,2.2511540738851807
+"Charge=medium, TechSupport=No, Tenure=0-12m, UnlimitedData=Yes",0.051114581854323445,0.5970149253731343,2.2497464523290445
+"Contract=Month-to-Month, OnlineSecurity=No, Payment=Bank Withdrawal, Referrals=No",0.10166122391026551,0.5966666666666667,2.248434100231853
+"OnlineSecurity=No, PaperlessBilling=Yes, Tenure=0-12m",0.09612381087604714,0.5964757709251102,2.2477147429778226
+"Contract=Month-to-Month, Dependents=No, OnlineSecurity=No, Tenure=0-12m",0.123810876047139,0.595221843003413,2.2429895346565205
+"Contract=Month-to-Month, Dependents=No, Offer=No offer, Payment=Bank Withdrawal",0.09115433764021014,0.5949953660797034,2.242136095933307
+"Charge=medium, Contract=Month-to-Month, OnlineSecurity=No, TechSupport=No",0.07283827914241091,0.5944380069524913,2.240035785428783
+"Contract=Month-to-Month, OnlineSecurity=No, PaperlessBilling=Yes, UnlimitedData=Yes",0.12934828908135737,0.594259621656882,2.2393635716048257
+"Contract=Month-to-Month, Dependents=No, Offer=No offer, PaperlessBilling=Yes",0.09569785602726111,0.5938325991189427,2.237754411768172
+"Charge=medium, Contract=Month-to-Month, Tenure=0-12m, UnlimitedData=Yes",0.05622604003975579,0.5937031484257871,2.2372665994450607
+"Charge=high, Contract=Month-to-Month, Offer=No offer",0.05452222064461167,0.5935085007727975,2.236533103768225
+"Charge=medium, TechSupport=No, Tenure=0-12m",0.059633678830044015,0.5932203389830508,2.2354472164032244
+"Contract=Month-to-Month, Internet=Fiber Optic, UnlimitedData=Yes",0.1357376118131478,0.5930521091811415,2.2348132717831883
+"Contract=Month-to-Month, Payment=Bank Withdrawal, Referrals=No, TechSupport=No",0.10237114865824222,0.5929276315789473,2.2343441996846045
+"Age=30-59, TechSupport=No, Tenure=0-12m, UnlimitedData=Yes",0.05210847650149084,0.592891760904685,2.234209027314979
+"Charge=medium, Dependents=No, Internet=Fiber Optic, OnlineSecurity=No",0.061763453073974156,0.5926430517711172,2.233271810392712
+"Charge=medium, Contract=Month-to-Month, Tenure=0-12m",0.06545506176345307,0.5925449871465296,2.232902270986093
+"Charge=high, Contract=Month-to-Month, Internet=Fiber Optic, PaperlessBilling=Yes",0.07567797813431776,0.5922222222222223,2.2316859877534037
+"Age=30-59, Dependents=No, Tenure=0-12m, UnlimitedData=Yes",0.055658100241374416,0.5921450151057401,2.231395046222433
+"Contract=Month-to-Month, PaperlessBilling=Yes, TechSupport=No, UnlimitedData=Yes",0.12977424393014342,0.5919689119170986,2.2307314321199168
+"Charge=medium, Internet=Fiber Optic, OnlineSecurity=No, PaperlessBilling=Yes",0.051682521652704816,0.591869918699187,2.230358393471575
+"Contract=Month-to-Month, OnlineSecurity=No, PaperlessBilling=Yes, TechSupport=No",0.13914525060343605,0.5917874396135266,2.230047585445729
+"Contract=Month-to-Month, Dependents=No, Payment=Bank Withdrawal",0.16072696294192815,0.5908141962421712,2.226380087818947
+"Contract=Month-to-Month, Dependents=No, TechSupport=No, Tenure=0-12m",0.12153911685361352,0.590752242926156,2.226146627570314
+"Charge=medium, Contract=Month-to-Month, OnlineSecurity=No, Payment=Bank Withdrawal",0.059065739031662644,0.5900709219858156,2.223579188628196
+"Charge=high, Contract=Month-to-Month, UnlimitedData=Yes",0.08220928581570354,0.589613034623218,2.221853720091666
+"Contract=Month-to-Month, Offer=Offer E, TechSupport=No",0.05381229589663496,0.5894245723172629,2.221143532814597
+"Contract=Month-to-Month, Offer=Offer E, TechSupport=No, Tenure=0-12m",0.05381229589663496,0.5894245723172629,2.221143532814597
+"Offer=No offer, OnlineSecurity=No, PaperlessBilling=Yes, Tenure=0-12m",0.0519664915518955,0.5893719806763285,2.220945350403093
+"Age=30-59, Contract=Month-to-Month, Dependents=No, Internet=Fiber Optic",0.06999858015050404,0.5883054892601431,2.2169264638090893
+"Contract=Month-to-Month, Internet=Fiber Optic",0.15717733920204457,0.5882040382571733,2.2165441634271112
+"Charge=medium, Internet=Fiber Optic, PaperlessBilling=Yes, TechSupport=No",0.053244356098253585,0.5877742946708464,2.214924749794955
+"Charge=medium, Internet=Fiber Optic, Payment=Bank Withdrawal, TechSupport=No",0.052392446400681525,0.5875796178343949,2.2141911441453415
+"Payment=Bank Withdrawal, Tenure=0-12m",0.10066732926309811,0.5874067937033969,2.2135398865987286
+"Charge=medium, Contract=Month-to-Month, PaperlessBilling=Yes, Payment=Bank Withdrawal",0.051682521652704816,0.5870967741935483,2.212371632233901
+"Internet=Fiber Optic, OnlineSecurity=No, Referrals=No, TechSupport=No",0.0900184580434474,0.5864939870490287,2.2101001341820803
+"Dependents=No, Internet=Fiber Optic, OnlineSecurity=No, TechSupport=No",0.12764446968621326,0.5864318330071755,2.2098659175331923
+"Referrals=No, Tenure=0-12m, UnlimitedData=Yes",0.09087036774101945,0.5860805860805861,2.208542304850491
+"Charge=medium, Contract=Month-to-Month, Dependents=No, OnlineSecurity=No",0.0751100383359364,0.5858250276854927,2.2075792776826777
+"Contract=Month-to-Month, PaperlessBilling=Yes, Payment=Bank Withdrawal",0.13516967201476643,0.5851259987707437,2.2049451093324492
+"PaperlessBilling=Yes, Referrals=No, Tenure=0-12m",0.08149936106772682,0.5851172273190621,2.2049120556490927
+"Contract=Month-to-Month, Offer=Offer E",0.059917648729234704,0.5844875346260388,2.2025391687379297
+"Contract=Month-to-Month, Offer=Offer E, Tenure=0-12m",0.059917648729234704,0.5844875346260388,2.2025391687379297
+"Charge=medium, Contract=Month-to-Month, Payment=Bank Withdrawal, TechSupport=No",0.06162146812437882,0.5833333333333334,2.1981897627965044
+"Charge=high, Dependents=No, OnlineSecurity=No, TechSupport=No",0.07212835439443419,0.5825688073394495,2.1953087801453943
+"Charge=high, Contract=Month-to-Month",0.09441999148090302,0.5823117338003503,2.1943400434220797
+"Dependents=No, Offer=Offer E, TechSupport=No",0.05125656680391878,0.582258064516129,2.1941378001001053
+"Dependents=No, Offer=Offer E, TechSupport=No, Tenure=0-12m",0.05125656680391878,0.582258064516129,2.1941378001001053
+"Contract=Month-to-Month, Payment=Bank Withdrawal, Referrals=No, UnlimitedData=Yes",0.09470396138009371,0.5820244328097731,2.1932573998283744
+"Charge=medium, Dependents=No, Internet=Fiber Optic, TechSupport=No",0.06332528751952293,0.5814863102998696,2.191229579155688
+"Contract=Month-to-Month, Offer=No offer, PaperlessBilling=Yes, TechSupport=No",0.08916654834587534,0.5809435707678076,2.189184360041556
+"Age=30-59, Contract=Month-to-Month, PaperlessBilling=Yes, Tenure=0-12m",0.05381229589663496,0.5803981623277182,2.187129083613761
+"Internet=Fiber Optic, PaperlessBilling=Yes, Referrals=No, TechSupport=No",0.08263524066448956,0.580259222333001,2.186605512515423
+"Offer=No offer, Payment=Bank Withdrawal, Tenure=0-12m",0.05466420559420702,0.5798192771084337,2.184947655791706
+"Charge=medium, Internet=Fiber Optic, OnlineSecurity=No, TechSupport=No",0.062047422973164845,0.5795755968169761,2.1840293891824305
+"Charge=medium, Contract=Month-to-Month, Dependents=No, TechSupport=No",0.07652988783188983,0.5795698924731182,2.184007893359107
+"Internet=Fiber Optic, Payment=Bank Withdrawal, Referrals=No, TechSupport=No",0.07965355672298736,0.5795454545454546,2.183915803297826
+"Charge=medium, Dependents=No, Tenure=0-12m, UnlimitedData=Yes",0.05281840124946756,0.5794392523364486,2.1835155988259
+"Contract=Month-to-Month, Offer=No offer, Payment=Bank Withdrawal, TechSupport=No",0.08547493965639642,0.5794032723772858,2.183380014635219
+"Contract=Month-to-Month, OnlineSecurity=No, Referrals=No, UnlimitedData=Yes",0.11358795967627432,0.5792903692976105,2.1829545591027664
+"Contract=Month-to-Month, PaperlessBilling=Yes, Referrals=No, TechSupport=No",0.10861848644043731,0.579106737320212,2.1822625740750414
+"Charge=high, Contract=Month-to-Month, Internet=Fiber Optic, Offer=No offer",0.051114581854323445,0.5787781350482315,2.181024293817386
+"Contract=Month-to-Month, Dependents=No, Tenure=0-12m",0.1347437171659804,0.5786585365853658,2.1805736079030127
+"Contract=Month-to-Month, Dependents=No, Referrals=Yes",0.06431918216669033,0.578544061302682,2.180142227798175
+"Contract=Month-to-Month, Dependents=No, PaperlessBilling=Yes",0.16839415022007667,0.5782545099951243,2.1790511042780416
+"Charge=high, Contract=Month-to-Month, Internet=Fiber Optic, UnlimitedData=Yes",0.07766576742865257,0.5782241014799153,2.1789365151006117
+"Age=30-59, Payment=Bank Withdrawal, Tenure=0-12m",0.05253443135027687,0.578125,2.178563068485821
+"Contract=Month-to-Month, Offer=No offer, OnlineSecurity=No, Payment=Bank Withdrawal",0.08533295470680108,0.5778846153846153,2.177657221056097
+"Charge=medium, Contract=Month-to-Month, PaperlessBilling=Yes, TechSupport=No",0.06275734772114155,0.5777777777777777,2.177254622198442
+"Contract=Month-to-Month, Referrals=No, TechSupport=No, UnlimitedData=Yes",0.11415589947465568,0.5775862068965517,2.176532720798509
+"Charge=medium, Contract=Month-to-Month, Dependents=No, Payment=Bank Withdrawal",0.06304131762033224,0.577373211963589,2.1757300866022242
+"Contract=Month-to-Month, OnlineSecurity=No, PaperlessBilling=Yes, Referrals=No",0.10776657674286526,0.5771863117870722,2.1750257859370516
+"Dependents=No, Offer=Offer E",0.0569359647877325,0.576978417266187,2.174242371752678
+"Dependents=No, Offer=Offer E, Tenure=0-12m",0.0569359647877325,0.576978417266187,2.174242371752678
+"PaperlessBilling=Yes, Tenure=0-12m",0.1049268777509584,0.5746500777604977,2.1654684310685846
+"Charge=medium, Contract=Month-to-Month, OnlineSecurity=No, PaperlessBilling=Yes",0.06076955842680676,0.574496644295302,2.1648902438586473
+"Contract=Month-to-Month, OnlineSecurity=No, Payment=Bank Withdrawal",0.14908419707511003,0.5743982494529539,2.1645194600840845
+"Charge=medium, Contract=Month-to-Month, OnlineSecurity=No, Referrals=No",0.05977566377963936,0.5735694822888283,2.16139639580536
+"Charge=medium, Dependents=No, Tenure=0-12m",0.061479483174783474,0.5735099337748344,2.1611719976330432
+"Internet=Fiber Optic, OnlineSecurity=No, Payment=Bank Withdrawal, Referrals=No",0.08050546642055942,0.5733063700707787,2.160404903375331
+"Contract=Month-to-Month, Offer=No offer, OnlineSecurity=No, PaperlessBilling=Yes",0.08888257844668465,0.5732600732600732,2.160230441931886
+"Age=30-59, Contract=Month-to-Month, Internet=Fiber Optic, OnlineSecurity=No",0.06502910691466704,0.5724999999999999,2.1573662386302828
+"Charge=medium, Internet=Fiber Optic, Payment=Bank Withdrawal",0.05409626579582564,0.5720720720720721,2.155753666989622
+"Offer=No offer, PaperlessBilling=Yes, Tenure=0-12m",0.05736191963651853,0.5714285714285714,2.1533287472292284
+"Contract=Month-to-Month, Dependents=No, Payment=Bank Withdrawal, Referrals=No",0.10833451654124662,0.5711077844311377,2.1521199174684336
+"Contract=Month-to-Month, PaperlessBilling=Yes, Referrals=No, UnlimitedData=Yes",0.1009512991622888,0.5706260032102729,2.1503044091010977
+"Charge=medium, Internet=Fiber Optic, PaperlessBilling=Yes",0.055090160442993044,0.5705882352941176,2.1501620873068323
+"Charge=high, Contract=Month-to-Month, Internet=Fiber Optic",0.08902456339628,0.57,2.147945425361155
+"Contract=Month-to-Month, Payment=Bank Withdrawal, TechSupport=No",0.1509300014198495,0.5699731903485254,2.1478443978730146
+"Age=30-59, Contract=Month-to-Month, Tenure=0-12m, UnlimitedData=Yes",0.059633678830044015,0.5691056910569106,2.1445753783380526
+"Tenure=0-12m, UnlimitedData=Yes",0.11614368876899049,0.5684503127171647,2.1421056995543024
+"Charge=medium, Contract=Month-to-Month, Dependents=No, PaperlessBilling=Yes",0.06446116711628568,0.5682102628285357,2.1412011134838824
+"Charge=medium, Dependents=No, Internet=Fiber Optic, UnlimitedData=Yes",0.05622604003975579,0.5681492109038737,2.140971049971098
+"Internet=Fiber Optic, OnlineSecurity=No, PaperlessBilling=Yes, Referrals=No",0.08263524066448956,0.5678048780487804,2.139673491758994
+"Charge=medium, Dependents=No, Internet=Fiber Optic",0.06573903166264376,0.5674019607843137,2.1381551684344147
+"Contract=Month-to-Month, Dependents=No, OnlineSecurity=No, TechSupport=No",0.1727956836575323,0.5673659673659673,2.138019533525151
+"Internet=Fiber Optic, OnlineSecurity=No, Payment=Bank Withdrawal, TechSupport=No",0.10705665199488854,0.5673438675696012,2.1379362543032108
+"Contract=Month-to-Month, Offer=No offer, Payment=Bank Withdrawal, UnlimitedData=Yes",0.08149936106772682,0.567193675889328,2.1373702831934387
+"Dependents=No, Internet=Fiber Optic, Payment=Bank Withdrawal, TechSupport=No",0.11642765866818117,0.5666897028334485,2.1354711487725937
+"Contract=Month-to-Month, Dependents=No, Offer=No offer, UnlimitedData=Yes",0.10166122391026551,0.5664556962025317,2.1345893356631516
+"Age=30-59, Contract=Month-to-Month, Internet=Fiber Optic, Payment=Bank Withdrawal",0.059065739031662644,0.5659863945578232,2.1328208543984744
+"Age=30-59, Contract=Month-to-Month, Internet=Fiber Optic, Referrals=No",0.05068862700553741,0.564873417721519,2.1286267956194
+"Dependents=No, Internet=Fiber Optic, OnlineSecurity=No, Payment=Bank Withdrawal",0.11813147806332529,0.5648336727766463,2.128477023737785
+"Dependents=No, Internet=Fiber Optic, PaperlessBilling=Yes, TechSupport=No",0.11926735766008803,0.5645161290322581,2.1272804156095204
+"Internet=Fiber Optic, OnlineSecurity=No, PaperlessBilling=Yes, TechSupport=No",0.10947039613800937,0.5640087783467447,2.125368553181446
+"Contract=Month-to-Month, Offer=No offer, OnlineSecurity=No, UnlimitedData=Yes",0.09328411188414028,0.5639484978540773,2.1251413966753696
+"Contract=Month-to-Month, Offer=No offer, TechSupport=No, UnlimitedData=Yes",0.09413602158171235,0.5637755102040817,2.12448952293598
+"Contract=Month-to-Month, OnlineSecurity=No, TechSupport=No, Tenure=0-12m",0.12125514695442283,0.5636963696369637,2.1241912955340476
+"Contract=Month-to-Month, Dependents=No, UnlimitedData=Yes",0.17890103649013206,0.5635062611806798,2.1234749050270345
+"Offer=No offer, Tenure=0-12m, UnlimitedData=Yes",0.06375124236830895,0.5633626097867,2.1229335798436213
+"Contract=Month-to-Month, Dependents=No, Offer=No offer, Tenure=0-12m",0.07241232429362487,0.5629139072847682,2.121242722849985
+"Dependents=No, Internet=Fiber Optic, OnlineSecurity=No, PaperlessBilling=Yes",0.12168110180320886,0.5619672131147541,2.117675271250515
+"Internet=Fiber Optic, Offer=No offer, Referrals=No, TechSupport=No",0.057503904586113874,0.5609418282548476,2.113811287532847
+"Charge=medium, Internet=Fiber Optic, OnlineSecurity=No",0.06431918216669033,0.5606435643564357,2.112687332136103
+"Charge=medium, Internet=Fiber Optic, Referrals=No",0.05068862700553741,0.5604395604395604,2.111918579013282
+"Age=60+, Internet=Fiber Optic, OnlineSecurity=No, TechSupport=No",0.05310237114865824,0.5598802395209581,2.109810875840614
+"Contract=Month-to-Month, Offer=No offer, PaperlessBilling=Yes, UnlimitedData=Yes",0.08504898480761039,0.5598130841121496,2.1095578124140553
+"Contract=Month-to-Month, OnlineSecurity=No, PaperlessBilling=Yes",0.15618344455487718,0.5595116988809766,2.108422094820074
+"Charge=medium, Contract=Month-to-Month, Referrals=No, TechSupport=No",0.0609115433764021,0.559322033898305,2.1077073754658975
+"Contract=Month-to-Month, PaperlessBilling=Yes, TechSupport=No",0.15604145960528185,0.5592875318066157,2.1075773603606174
+"Age=30-59, Contract=Month-to-Month, Internet=Fiber Optic, TechSupport=No",0.06375124236830895,0.5591531755915317,2.107071062435076
+"Contract=Month-to-Month, Dependents=No, PaperlessBilling=Yes, Referrals=No",0.11656964361777651,0.5588835942818243,2.106055192363236
+"Charge=medium, Internet=Fiber Optic, OnlineSecurity=No, UnlimitedData=Yes",0.054806190543802355,0.5578034682080925,2.1019849259441385
+"Charge=medium, Referrals=No, Tenure=0-12m",0.05225046145108619,0.5575757575757576,2.1011268382054897
+"Contract=Month-to-Month, Payment=Bank Withdrawal, UnlimitedData=Yes",0.14241090444412893,0.5575319622012229,2.1009618029872725
+"Age=30-59, PaperlessBilling=Yes, Tenure=0-12m",0.05438023569501633,0.5574963609898108,2.1008276460413255
+"Offer=Offer E, OnlineSecurity=No, TechSupport=No",0.05125656680391878,0.5570987654320988,2.0993293766389893
+"Offer=Offer E, OnlineSecurity=No, TechSupport=No, Tenure=0-12m",0.05125656680391878,0.5570987654320988,2.0993293766389893
+"Contract=Month-to-Month, Payment=Bank Withdrawal, Referrals=No",0.11344597472667897,0.556794425087108,2.0981825232148212
+"Contract=Month-to-Month, Offer=No offer, Payment=Bank Withdrawal, Referrals=No",0.06360925741871362,0.5565217391304349,2.097154953823249
+"Contract=Month-to-Month, Dependents=No, Referrals=No, Tenure=0-12m",0.10876047139003266,0.555878084179971,2.094729452584021
+"Contract=Month-to-Month, OnlineSecurity=No, UnlimitedData=Yes",0.16342467698423968,0.5557701593433124,2.0943227566907163
+"Internet=Fiber Optic, PaperlessBilling=Yes, Payment=Bank Withdrawal, Referrals=No",0.07525202328553174,0.5555555555555556,2.0935140598061945
+"Contract=Month-to-Month, Offer=No offer, PaperlessBilling=Yes, Referrals=No",0.0688627005537413,0.5555555555555556,2.0935140598061945
+"Offer=Offer E, OnlineSecurity=No",0.05580008519096976,0.5550847457627118,2.0917398953487316
+"Offer=Offer E, OnlineSecurity=No, Tenure=0-12m",0.05580008519096976,0.5550847457627118,2.0917398953487316
+"Internet=Fiber Optic, Offer=No offer, OnlineSecurity=No, TechSupport=No",0.07596194803350845,0.5549792531120332,2.091342364723408
+"Age=60+, Internet=Fiber Optic, PaperlessBilling=Yes, TechSupport=No",0.0519664915518955,0.5545454545454546,2.089707670606547
+"Internet=Fiber Optic, Offer=No offer, OnlineSecurity=No, Referrals=No",0.058071844384495246,0.55420054200542,2.0884079279530083
+"Dependents=No, Internet=Fiber Optic, Offer=No offer, TechSupport=No",0.08291921056368025,0.5540796963946869,2.0879525423797642
+"Dependents=No, OnlineSecurity=No, TechSupport=No, Tenure=0-12m",0.11500780917222775,0.5540355677154583,2.0877862511610337
+"Dependents=No, Internet=Fiber Optic, Referrals=No, TechSupport=No",0.09683373562402385,0.554021121039805,2.0877318113875583
+"Contract=Month-to-Month, Referrals=No, TechSupport=No, Tenure=0-12m",0.10435893795257703,0.5538809344385832,2.0872035426703803
+"Contract=Month-to-Month, OnlineSecurity=No, Tenure=0-12m",0.13247195797245492,0.5527251184834123,2.0828480521555233
+"Contract=Month-to-Month, OnlineSecurity=No, Referrals=No, Tenure=0-12m",0.10464290785176772,0.5524737631184408,2.081900863372487
+"Dependents=No, Internet=Fiber Optic, OnlineSecurity=No, Referrals=No",0.09782763027119125,0.5520833333333334,2.080429596932406
+"Internet=Fiber Optic, Referrals=No, TechSupport=No, UnlimitedData=Yes",0.08661081925315917,0.5515370705244123,2.0783711009649197
+"Contract=Month-to-Month, Dependents=No, Referrals=No, UnlimitedData=Yes",0.12423683089592504,0.5496231155778895,2.0711586961022337
+"Contract=Month-to-Month, TechSupport=No, UnlimitedData=Yes",0.1648445264801931,0.5494557501183152,2.0705280086052933
+"Internet=Fiber Optic, PaperlessBilling=Yes, Payment=Bank Withdrawal, TechSupport=No",0.1009512991622888,0.549034749034749,2.0689415395675423
+"Charge=medium, Internet=Fiber Optic, TechSupport=No",0.06630697146102513,0.5487661574618096,2.0679293991458128
+"Charge=high, Dependents=No, Payment=Bank Withdrawal, TechSupport=No",0.07042453499929008,0.5486725663716814,2.067576717472312
+"Charge=high, OnlineSecurity=No, Payment=Bank Withdrawal, TechSupport=No",0.0619054380235695,0.5477386934673367,2.0640575805727406
+"Age=30-59, Contract=Month-to-Month, Internet=Fiber Optic, PaperlessBilling=Yes",0.058071844384495246,0.5475234270414994,2.06324638665237
+"Internet=Fiber Optic, OnlineSecurity=No, Referrals=No, UnlimitedData=Yes",0.08689478915234986,0.5474060822898033,2.0628041934548333
+"Contract=Month-to-Month, TechSupport=No, Tenure=0-12m",0.13062615362771546,0.5472932778108269,2.0623791094818906
+"Charge=medium, Internet=Fiber Optic, TechSupport=No, UnlimitedData=Yes",0.05651000993894647,0.5467032967032966,2.0601558687433483
+"Internet=Fiber Optic, Referrals=No, TechSupport=No",0.10009938946471673,0.5465116279069767,2.0594335983674887
+"Age=30-59, Tenure=0-12m, UnlimitedData=Yes",0.060201618628425387,0.5463917525773195,2.0589818691289787
+"Age=30-59, Dependents=No, Internet=Fiber Optic, OnlineSecurity=No",0.0688627005537413,0.5461711711711712,2.0581506466337927
+"Charge=high, OnlineSecurity=No, PaperlessBilling=Yes, TechSupport=No",0.06332528751952293,0.5458996328029376,2.05712740172878
+"Contract=Month-to-Month, PaperlessBilling=Yes, UnlimitedData=Yes",0.1476643475791566,0.5456453305351521,2.0561691080572904
+"Contract=Month-to-Month, Dependents=No, OnlineSecurity=No",0.19352548629845237,0.5456365092073658,2.0561358664245466
+"Dependents=No, Internet=Fiber Optic, Offer=No offer, OnlineSecurity=No",0.08504898480761039,0.5455373406193078,2.0557621669244432
+"Dependents=No, OnlineSecurity=No, TechSupport=No, UnlimitedData=Yes",0.14638648303279853,0.5455026455026455,2.055631424438273
+"Contract=Month-to-Month, Dependents=No, Offer=No offer, TechSupport=No",0.10847650149084197,0.5453247680228408,2.0549611242294636
+"Age=60+, Dependents=No, Internet=Fiber Optic, TechSupport=No",0.05764588953570921,0.5449664429530201,2.0536108388004926
+"Charge=medium, Contract=Month-to-Month, OnlineSecurity=No",0.07965355672298736,0.5436046511627907,2.048479164333619
+"Dependents=No, OnlineSecurity=No, Tenure=0-12m",0.1255146954422831,0.5433312845728334,2.047449030094417
+"Charge=medium, Contract=Month-to-Month, OnlineSecurity=No, UnlimitedData=Yes",0.06772682095697856,0.5432801822323462,2.0472564598514786
+"Contract=Month-to-Month, Dependents=No, TechSupport=No",0.193383501348857,0.5432788193059434,2.0472513239014223
+"Contract=Month-to-Month, PaperlessBilling=Yes, Referrals=No",0.12196507170239955,0.5426405559065066,2.0448461397803777
+"Internet=Fiber Optic, OnlineSecurity=No, TechSupport=No, UnlimitedData=Yes",0.11330398977708363,0.5424881033310673,2.044271648882133
+"Dependents=No, Internet=Fiber Optic, OnlineSecurity=No, UnlimitedData=Yes",0.1257986653414738,0.5422276621787026,2.043290221896523
+"Charge=medium, Tenure=0-12m, UnlimitedData=Yes",0.056651994888541814,0.5421195652173914,2.0428828773815337
+"Charge=high, Dependents=No, PaperlessBilling=Yes, TechSupport=No",0.07241232429362487,0.5419766206163656,2.0423442156238965
+"Contract=Month-to-Month, Dependents=No, Offer=No offer, OnlineSecurity=No",0.10819253159165128,0.5411931818181818,2.0393919633737045
+"Internet=Fiber Optic, OnlineSecurity=No, Referrals=No",0.10052534431350277,0.5408708938120703,2.0381774773239223
+"Charge=medium, OnlineSecurity=No, Payment=Bank Withdrawal, TechSupport=No",0.05651000993894647,0.5407608695652174,2.0377628701700514
+"Charge=medium, Tenure=0-12m",0.06602300156183445,0.5406976744186047,2.03752473029975
+"Internet=Fiber Optic, Offer=No offer, PaperlessBilling=Yes, TechSupport=No",0.07184438449524351,0.5405982905982907,2.0371502197344893
+"Charge=high, Dependents=No, Referrals=No, TechSupport=No",0.051114581854323445,0.5405405405405406,2.0369325987303513
+"Contract=Month-to-Month, Offer=No offer, Payment=Bank Withdrawal",0.0969757205736192,0.5403481012658228,2.0362074249412463
+"Charge=medium, Contract=Month-to-Month, PaperlessBilling=Yes, Referrals=No",0.05054664205594207,0.5402124430955993,2.0356962208252036
+"OnlineSecurity=No, Payment=Bank Withdrawal, TechSupport=No, UnlimitedData=Yes",0.11742155331534858,0.5398172323759791,2.034206938268604
+"Contract=Month-to-Month, Referrals=No, Tenure=0-12m",0.11458185432344171,0.5387182910547397,2.0300657698761535
+"Dependents=No, TechSupport=No, Tenure=0-12m",0.12295896634956695,0.5385572139303483,2.0294587788718257
+"Contract=Month-to-Month, Offer=No offer, PaperlessBilling=Yes",0.10123526906147948,0.5385196374622356,2.029317178516065
+"Internet=Fiber Optic, OnlineSecurity=No, TechSupport=No",0.13147806332528753,0.5383720930232558,2.028761183072654
+"Dependents=No, Internet=Fiber Optic, TechSupport=No, UnlimitedData=Yes",0.1248047706943064,0.5382731169626455,2.0283882090786043
+"Age=30-59, Dependents=No, Internet=Fiber Optic, TechSupport=No",0.06616498651142978,0.5381062355658198,2.02775934568757
+"Contract=Month-to-Month, Internet=Fiber Optic, Referrals=Yes",0.05125656680391878,0.5380029806259314,2.027370247484449
+"Internet=Fiber Optic, OnlineSecurity=No, PaperlessBilling=Yes, Payment=Bank Withdrawal",0.10265511855743291,0.5379464285714286,2.027157140946266
+"Age=30-59, Contract=Month-to-Month, Internet=Fiber Optic, UnlimitedData=Yes",0.06346727246911828,0.5379061371841155,2.027005309891774
+"Age=60+, Internet=Fiber Optic, OnlineSecurity=No, PaperlessBilling=Yes",0.05154053670310947,0.5377777777777778,2.0265216098923964
+"Age=60+, PaperlessBilling=Yes, Payment=Bank Withdrawal, TechSupport=No",0.051682521652704816,0.5376661742983752,2.0261010516765414
+"Charge=high, Dependents=No, OnlineSecurity=No, Payment=Bank Withdrawal",0.0738321737895783,0.5371900826446281,2.0243069834489646
+"Charge=medium, OnlineSecurity=No, Referrals=No, TechSupport=No",0.05551611529177907,0.5370879120879121,2.0239219715543952
+"Age=60+, Dependents=No, Internet=Fiber Optic, OnlineSecurity=No",0.056651994888541814,0.5370121130551817,2.023636336141062
+"Age=30-59, Contract=Month-to-Month, Dependents=No, Payment=Bank Withdrawal",0.07624591793269914,0.537,2.0235906902086676
+"Dependents=No, Internet=Fiber Optic, OnlineSecurity=No",0.14638648303279853,0.5358627858627858,2.0193052973951846
+"Internet=Fiber Optic, Offer=No offer, Payment=Bank Withdrawal, TechSupport=No",0.06900468550333665,0.5358324145534731,2.019190848421675
+"OnlineSecurity=No, Referrals=No, TechSupport=No, UnlimitedData=Yes",0.10521084765014908,0.5354046242774566,2.017578795498195
+"Contract=Month-to-Month, Tenure=0-12m",0.14539258838563113,0.5352848928384736,2.017127608486554
+"Charge=high, Dependents=No, OnlineSecurity=No, PaperlessBilling=Yes",0.07667187278148516,0.535183349851338,2.016744961478316
+"Charge=medium, Contract=Month-to-Month, TechSupport=No, UnlimitedData=Yes",0.07028255004969473,0.5351351351351352,2.0165632727430483
+"Internet=Fiber Optic, Offer=No offer, Payment=Bank Withdrawal, Referrals=No",0.05154053670310947,0.5346097201767305,2.014583338258273
+"Dependents=No, Internet=Fiber Optic, TechSupport=No",0.14425670878886837,0.5344555497106784,2.014002373789357
+"Charge=medium, Contract=Month-to-Month, TechSupport=No",0.0817833309669175,0.5343228200371057,2.0135022052013567
+"Contract=Month-to-Month, Offer=No offer, TechSupport=No, Tenure=0-12m",0.07099247479767144,0.5341880341880342,2.012994288275187
+"Charge=medium, Dependents=No, OnlineSecurity=No, TechSupport=No",0.07099247479767144,0.5341880341880342,2.012994288275187
+"Offer=Offer E, TechSupport=No",0.05438023569501633,0.5341701534170153,2.0129269077132363
+"Offer=Offer E, TechSupport=No, Tenure=0-12m",0.05438023569501633,0.5341701534170153,2.0129269077132363
+"Dependents=No, Internet=Fiber Optic, Payment=Bank Withdrawal, Referrals=No",0.08675280420275451,0.5340909090909091,2.012628289313682
+"Charge=medium, OnlineSecurity=No, PaperlessBilling=Yes, TechSupport=No",0.05821382933409058,0.5338541666666666,2.0117361668450147
+"Contract=Month-to-Month, Payment=Bank Withdrawal",0.16967201476643476,0.5334821428571429,2.0103342601085377
+"Dependents=No, Internet=Fiber Optic, PaperlessBilling=Yes, Payment=Bank Withdrawal",0.11259406502910692,0.5332885003362475,2.0096045520964103
+"Contract=Month-to-Month, Offer=No offer, Referrals=No, UnlimitedData=Yes",0.07269629419281556,0.5327783558792925,2.0076821618287086
+"Internet=Fiber Optic, Offer=No offer, PaperlessBilling=Yes, Referrals=No",0.05452222064461167,0.5325936199722607,2.006986016835009
+"PaperlessBilling=Yes, Payment=Bank Withdrawal, Referrals=No, TechSupport=No",0.08490699985801504,0.5325022261798753,2.006641615294201
+"Charge=medium, Internet=Fiber Optic",0.06872071560414596,0.5324532453245325,2.0064570394974224
+"Contract=Month-to-Month, Referrals=No, UnlimitedData=Yes",0.12949027403095273,0.5323992994746061,2.0062537539859018
+"Dependents=No, PaperlessBilling=Yes, Payment=Bank Withdrawal, TechSupport=No",0.12310095129916229,0.5319018404907976,2.0043791667076976
+"Age=60+, OnlineSecurity=No, TechSupport=No, UnlimitedData=Yes",0.05764588953570921,0.5314136125654451,2.0025393650606897
+"Age=60+, Dependents=No, PaperlessBilling=Yes, TechSupport=No",0.0619054380235695,0.5304136253041363,1.9987710877565712
+"Age=30-59, Contract=Month-to-Month, Dependents=No, Tenure=0-12m",0.06999858015050404,0.5301075268817204,1.997617609324749
+"Contract=Month-to-Month, Offer=No offer, OnlineSecurity=No, Tenure=0-12m",0.07141842964645748,0.530031612223393,1.9973315381965524
+"Age=30-59, Internet=Fiber Optic, OnlineSecurity=No, TechSupport=No",0.06062757347721141,0.5297766749379652,1.996370851572011
+"Age=60+, OnlineSecurity=No, PaperlessBilling=Yes, TechSupport=No",0.0569359647877325,0.5297225891677675,1.9961670387953911
+"Charge=medium, Contract=Month-to-Month, Dependents=No, UnlimitedData=Yes",0.07241232429362487,0.5295950155763239,1.9956863000021665
+"Charge=high, Dependents=No, OnlineSecurity=No, Referrals=No",0.05352832599744427,0.5294943820224719,1.995307080034387
+"Charge=medium, Contract=Month-to-Month, Dependents=No",0.08476501490841971,0.5292553191489362,1.9944062133579226
+Offer=Offer E,0.060485588527616076,0.529192546583851,1.9941696659122856
+"Offer=Offer E, Tenure=0-12m",0.060485588527616076,0.529192546583851,1.9941696659122856
+"Charge=high, Referrals=No, TechSupport=No",0.05281840124946756,0.5291607396870555,1.9940498071781334
+"OnlineSecurity=No, PaperlessBilling=Yes, TechSupport=No, UnlimitedData=Yes",0.12097117705523215,0.5288640595903166,1.9929318200613158
+"Charge=medium, Internet=Fiber Optic, UnlimitedData=Yes",0.05863978418287662,0.528809218950064,1.9927251626887645
+"Charge=medium, Contract=Month-to-Month, Payment=Bank Withdrawal",0.06659094136021582,0.5287485907553551,1.9924966959282855
+"Internet=Fiber Optic, Offer=No offer, OnlineSecurity=No, Payment=Bank Withdrawal",0.07070850489848077,0.5286624203821657,1.9921719779302263
+"Age=30-59, Contract=Month-to-Month, Internet=Fiber Optic",0.07255430924322022,0.5284384694932782,1.9913280581279604
+"Charge=high, OnlineSecurity=No, TechSupport=No, UnlimitedData=Yes",0.06403521226749964,0.5281030444964872,1.9900640676237338
+"Internet=Fiber Optic, Offer=No offer, OnlineSecurity=No, PaperlessBilling=Yes",0.0738321737895783,0.5279187817258884,1.9893697055620285
+"OnlineSecurity=No, PaperlessBilling=Yes, Payment=Bank Withdrawal, Referrals=No",0.08476501490841971,0.5278514588859416,1.9891160112004744
+"Dependents=No, Offer=No offer, TechSupport=No, Tenure=0-12m",0.06644895641062047,0.5276211950394588,1.988248302120336
+"Dependents=No, OnlineSecurity=No, PaperlessBilling=Yes, Payment=Bank Withdrawal",0.12466278574471105,0.5273273273273273,1.9871409129836095
+"Dependents=No, Referrals=No, TechSupport=No, Tenure=0-12m",0.09967343461593071,0.5266316579144786,1.9845194043294128
+"Internet=Fiber Optic, Payment=Bank Withdrawal, Referrals=No, UnlimitedData=Yes",0.07766576742865257,0.5264677574590952,1.983901774095456
+"Dependents=No, Internet=Fiber Optic, PaperlessBilling=Yes, Referrals=No",0.0907283827914241,0.5263591433278418,1.9834924807158854
+"Charge=medium, Contract=Month-to-Month, Payment=Bank Withdrawal, UnlimitedData=Yes",0.05651000993894647,0.5257595772787318,1.9812331207994156
+"Age=60+, Dependents=No, OnlineSecurity=No, PaperlessBilling=Yes",0.0619054380235695,0.5253012048192771,1.9795058242601222
+"Dependents=No, Payment=Bank Withdrawal, TechSupport=No, UnlimitedData=Yes",0.12920630413176204,0.5251009809578765,1.9787513156160106
+"Dependents=No, OnlineSecurity=No, Referrals=No, Tenure=0-12m",0.1009512991622888,0.5247232472324723,1.9773278920590167
+"Age=60+, OnlineSecurity=No, PaperlessBilling=Yes, Payment=Bank Withdrawal",0.051114581854323445,0.5240174672489083,1.9746682834853189
+"Dependents=No, Tenure=0-12m",0.13658952151071987,0.5233949945593036,1.9723226038957598
+"Age=30-59, Dependents=No, Internet=Fiber Optic, Payment=Bank Withdrawal",0.06403521226749964,0.5232018561484919,1.9715947955344184
+"Age=30-59, Contract=Month-to-Month, PaperlessBilling=Yes, Payment=Bank Withdrawal",0.06275734772114155,0.523076923076923,1.9711240070790628
+"Contract=Month-to-Month, PaperlessBilling=Yes",0.17733920204458328,0.5230318257956449,1.9709540658527163
+"Contract=Month-to-Month, OnlineSecurity=No, Referrals=No, TechSupport=No",0.13020019877892944,0.5228050171037628,1.9700993769191018
+"Contract=Month-to-Month, Offer=No offer, Referrals=No, Tenure=0-12m",0.0619054380235695,0.5227817745803357,1.9700117915298576
+"Dependents=No, Internet=Fiber Optic, Offer=No offer, PaperlessBilling=Yes",0.08149936106772682,0.5227686703096539,1.969962410375009
+"Internet=Fiber Optic, Payment=Bank Withdrawal, Referrals=No",0.0897344881442567,0.522746071133168,1.969877249326325
+"Dependents=No, Offer=No offer, OnlineSecurity=No, Tenure=0-12m",0.0671588811585972,0.5226519337016574,1.9695225088607666
+"Dependents=No, OnlineSecurity=No, Payment=Bank Withdrawal, UnlimitedData=Yes",0.12892233423257135,0.522439585730725,1.9687223126278737
+"Age=30-59, Contract=Month-to-Month, Dependents=No, PaperlessBilling=Yes",0.07851767712622462,0.52219074598678,1.967784603523216
+"Charge=high, Internet=Fiber Optic, Referrals=No, TechSupport=No",0.0509725969047281,0.5218023255813954,1.9663209090795972
+"Charge=high, OnlineSecurity=No, TechSupport=No",0.0738321737895783,0.5215646940822467,1.9654254362874601
+"Age=30-59, Dependents=No, OnlineSecurity=No, Tenure=0-12m",0.06559704671304842,0.5214446952595937,1.9649732416871686
+"Contract=Month-to-Month, Dependents=No, Referrals=No, TechSupport=No",0.13815135595626862,0.5211569362613818,1.9638888721717025
+"Contract=Month-to-Month, Dependents=No, OnlineSecurity=No, Referrals=No",0.13829334090586398,0.5211342964151953,1.9638035578663562
+"Charge=medium, Contract=Month-to-Month, PaperlessBilling=Yes",0.06829476075535994,0.5211267605633804,1.9637751603252476
+"Payment=Bank Withdrawal, Referrals=No, TechSupport=No, UnlimitedData=Yes",0.0887405934970893,0.5208333333333334,1.9626694310683075
+"OnlineSecurity=No, Referrals=No, TechSupport=No, Tenure=0-12m",0.09782763027119125,0.5207860922146637,1.9624914111652625
+"Dependents=No, Internet=Fiber Optic, Offer=No offer, Payment=Bank Withdrawal",0.07709782763027119,0.5206136145733461,1.9618414593044817
+"Contract=Month-to-Month, Offer=No offer, Tenure=0-12m",0.07894363197501066,0.5205992509363296,1.9617873324476025
+"Charge=medium, Contract=Month-to-Month, Dependents=No, Referrals=No",0.06417719721709499,0.520138089758343,1.9600495271096892
+"Age=30-59, Contract=Month-to-Month, OnlineSecurity=No, Payment=Bank Withdrawal",0.07156041459605282,0.5201238390092878,1.9599958256513716
+"PaperlessBilling=Yes, Referrals=No, TechSupport=No, UnlimitedData=Yes",0.09385205168252166,0.5200629425649095,1.959766348038875
+"Internet=Fiber Optic, Payment=Bank Withdrawal, TechSupport=No, UnlimitedData=Yes",0.103932983103791,0.518781006378455,1.9549355954646648
+"Charge=high, Dependents=No, Offer=No offer, OnlineSecurity=No",0.051824506602300154,0.5184659090909091,1.953748206381633
+"Charge=high, Dependents=No, TechSupport=No, UnlimitedData=Yes",0.07454209853755502,0.5182625863770978,1.9529820202535577
+"OnlineSecurity=No, Payment=Bank Withdrawal, Referrals=No, UnlimitedData=Yes",0.0887405934970893,0.5182421227197347,1.9529049065356292
+"Dependents=No, PaperlessBilling=Yes, TechSupport=No, UnlimitedData=Yes",0.13360783756921765,0.5181718061674008,1.9526399308919227
+"Internet=Fiber Optic, PaperlessBilling=Yes, Referrals=No, UnlimitedData=Yes",0.08121539116853614,0.5181159420289855,1.952429416645342
+"Charge=high, Dependents=No, OnlineSecurity=No, UnlimitedData=Yes",0.07738179752946188,0.5180608365019012,1.9522217610930388
+"Age=60+, Internet=Fiber Optic, TechSupport=No",0.05949169388044867,0.5172839506172839,1.9492942023528788
+"OnlineSecurity=No, PaperlessBilling=Yes, Payment=Bank Withdrawal, TechSupport=No",0.11344597472667897,0.5171521035598705,1.9487973597496884
+"Charge=medium, Contract=Month-to-Month, PaperlessBilling=Yes, UnlimitedData=Yes",0.05835581428368593,0.5169811320754717,1.9481530835781418
+"Age=60+, OnlineSecurity=No, Payment=Bank Withdrawal, TechSupport=No",0.05466420559420702,0.5167785234899329,1.9473895885177086
+"Age=60+, Dependents=No, Payment=Bank Withdrawal, TechSupport=No",0.059633678830044015,0.5166051660516605,1.946736321295797
+"Contract=Month-to-Month, Dependents=No",0.21993468692318613,0.5165055018339446,1.946360754101911
+"Charge=high, PaperlessBilling=Yes, Payment=Bank Withdrawal, TechSupport=No",0.06247337782195087,0.5164319248826291,1.946083492214209
+"Internet=Fiber Optic, Payment=Bank Withdrawal, TechSupport=No",0.12026125230725543,0.5161486898232784,1.9450161703720437
+"Contract=Month-to-Month, Dependents=No, Offer=No offer",0.12338492119835298,0.5160332541567696,1.9445811712285328
+"Age=30-59, Dependents=No, TechSupport=No, Tenure=0-12m",0.06318330256992759,0.5156431054461182,1.9431109639684379
+"Age=30-59, Contract=Month-to-Month, Payment=Bank Withdrawal, TechSupport=No",0.07127644469686213,0.5154004106776181,1.9421964111302643
+"Internet=Fiber Optic, OnlineSecurity=No, Payment=Bank Withdrawal, UnlimitedData=Yes",0.10478489280136305,0.5153631284916201,1.9420559197252436
+"Age=60+, PaperlessBilling=Yes, TechSupport=No, UnlimitedData=Yes",0.0539542808462303,0.5149051490514905,1.9403301042106194
+"Dependents=No, OnlineSecurity=No, PaperlessBilling=Yes, UnlimitedData=Yes",0.1350276870651711,0.5148890092041147,1.9402692840152915
+"Internet=Fiber Optic, PaperlessBilling=Yes, TechSupport=No, UnlimitedData=Yes",0.10677268209569786,0.5147159479808351,1.9396171330278338
+"Contract=Month-to-Month, Offer=No offer, OnlineSecurity=No, TechSupport=No",0.10208717875905154,0.5146743020758768,1.9394601977102195
+"Age=60+, Internet=Fiber Optic, TechSupport=No, UnlimitedData=Yes",0.050830611955132755,0.514367816091954,1.9383052588205627
+"OnlineSecurity=No, PaperlessBilling=Yes, Referrals=No, UnlimitedData=Yes",0.09413602158171235,0.5143522110162917,1.9382464538190165
+"Contract=Month-to-Month, Offer=No offer, UnlimitedData=Yes",0.10833451654124662,0.5138047138047138,1.9361833062207592
+"Age=30-59, Contract=Month-to-Month, Payment=Bank Withdrawal, Referrals=No",0.057787874485304556,0.5132408575031526,1.9340585122497076
+"Internet=Fiber Optic, PaperlessBilling=Yes, Referrals=No",0.09371006673292631,0.5132192846034215,1.9339772185456914
+"Charge=high, Dependents=No, TechSupport=No",0.08547493965639642,0.5132139812446718,1.9339572337646993
+"Age=60+, Dependents=No, TechSupport=No, UnlimitedData=Yes",0.06360925741871362,0.5131729667812143,1.9338026779240727
+"Internet=Fiber Optic, PaperlessBilling=Yes, TechSupport=No",0.12338492119835298,0.512987012987013,1.9331019435353303
+"Internet=Fiber Optic, OnlineSecurity=No, Payment=Bank Withdrawal",0.12168110180320886,0.5125598086124402,1.9314920984790884
+"Age=60+, Payment=Bank Withdrawal, TechSupport=No, UnlimitedData=Yes",0.05154053670310947,0.5119887165021156,1.9293400376267522
+"Charge=high, OnlineSecurity=No, Referrals=No",0.0549481754933977,0.5119047619047619,1.9290236693928504
+"Dependents=No, Internet=Fiber Optic, Payment=Bank Withdrawal, UnlimitedData=Yes",0.1168536135169672,0.5118159203980099,1.9286888856945872
+"Age=30-59, Internet=Fiber Optic, Payment=Bank Withdrawal, TechSupport=No",0.05580008519096976,0.51171875,1.928322716024612
+"PaperlessBilling=Yes, Payment=Bank Withdrawal, TechSupport=No, UnlimitedData=Yes",0.108902456339628,0.5116744496330887,1.9281557778308418
+"Contract=Month-to-Month, OnlineSecurity=No, TechSupport=No",0.18230867528042027,0.5107398568019093,1.924633928012759
+"Charge=medium, Contract=Month-to-Month, Referrals=No, UnlimitedData=Yes",0.057503904586113874,0.5100755667506297,1.9221306670009013
+"Dependents=No, Offer=No offer, Tenure=0-12m",0.07354820389038762,0.5098425196850395,1.9212524698457638
+"Age=60+, Internet=Fiber Optic, OnlineSecurity=No",0.05835581428368593,0.5092936802973977,1.9191842644914778
+"Dependents=No, Referrals=No, Tenure=0-12m",0.10975436603720005,0.5088874259381172,1.9176533659080572
+"Referrals=No, TechSupport=No, Tenure=0-12m",0.1049268777509584,0.508602890571232,1.9165811440841019
+"Internet=Fiber Optic, OnlineSecurity=No, PaperlessBilling=Yes, UnlimitedData=Yes",0.10762459179326991,0.5083836351441985,1.9157549183095717
+"Offer=No offer, OnlineSecurity=No, TechSupport=No, UnlimitedData=Yes",0.08760471390032656,0.5082372322899505,1.915203224728797
+"Charge=high, Dependents=No, OnlineSecurity=No",0.08959250319466136,0.5080515297906603,1.9145034373010272
+"Charge=medium, Contract=Month-to-Month, Referrals=No",0.06730086610819253,0.5080385852090031,1.9144546579063717
+"Dependents=No, OnlineSecurity=No, PaperlessBilling=Yes, TechSupport=No",0.1404231151497941,0.507700205338809,1.9131795324779195
+"Age=30-59, Contract=Month-to-Month, OnlineSecurity=No, Tenure=0-12m",0.07028255004969473,0.5076923076923078,1.913149771576738
+"Age=30-59, Contract=Month-to-Month, Dependents=No, UnlimitedData=Yes",0.08462302995882437,0.5076660988074957,1.9130510079728154
+"Age=30-59, Internet=Fiber Optic, OnlineSecurity=No, Payment=Bank Withdrawal",0.057219934686923185,0.5075566750629723,1.9126386637070698
+"Dependents=No, Internet=Fiber Optic, Payment=Bank Withdrawal",0.13488570211557574,0.5072076882007475,1.9113235676821103
+"Dependents=No, Internet=Fiber Optic, Offer=No offer, Referrals=No",0.06375124236830895,0.5067720090293453,1.9096817868344989
+"OnlineSecurity=No, Referrals=No, Tenure=0-12m",0.10563680249893512,0.5064669843430906,1.908532354589827
+"Dependents=No, OnlineSecurity=No, Payment=Bank Withdrawal, TechSupport=No",0.1357376118131478,0.5063559322033898,1.9081138740013237
+"Contract=Month-to-Month, Offer=No offer, Referrals=No, TechSupport=No",0.08093142126934545,0.5062166962699822,1.9075891877097295
+"Charge=high, Internet=Fiber Optic, OnlineSecurity=No, TechSupport=No",0.06943064035212268,0.5062111801242237,1.9075684010780671
+"Age=30-59, Contract=Month-to-Month, OnlineSecurity=No, UnlimitedData=Yes",0.07894363197501066,0.5059144676979072,1.9064502921328839
+"OnlineSecurity=No, PaperlessBilling=Yes, Payment=Bank Withdrawal, UnlimitedData=Yes",0.10932841118841403,0.5059132720105125,1.9064457863938145
+"Internet=Fiber Optic, Offer=No offer, TechSupport=No, UnlimitedData=Yes",0.07454209853755502,0.5057803468208093,1.9059448810374315
+"Age=60+, Dependents=No, OnlineSecurity=No, Payment=Bank Withdrawal",0.05863978418287662,0.5055079559363526,1.9049184235739598
+"Charge=high, Internet=Fiber Optic, OnlineSecurity=No, Referrals=No",0.052392446400681525,0.5054794520547945,1.9048110116757182
+"Internet=Fiber Optic, OnlineSecurity=No, PaperlessBilling=Yes",0.1255146954422831,0.5054316752429959,1.9046309731066988
+"Age=60+, Dependents=No, Internet=Fiber Optic, PaperlessBilling=Yes",0.05622604003975579,0.5051020408163265,1.9033888033544073
+"Internet=Fiber Optic, Offer=No offer, Referrals=No, UnlimitedData=Yes",0.05679397983813716,0.5050505050505051,1.9031945998238133
+"Age=60+, OnlineSecurity=No, PaperlessBilling=Yes, UnlimitedData=Yes",0.05281840124946756,0.5047489823609227,1.902058364241829
+"Dependents=No, Internet=Fiber Optic, Referrals=No, UnlimitedData=Yes",0.09612381087604714,0.5040953090096798,1.899595110409403
+"Contract=Month-to-Month, UnlimitedData=Yes",0.1892659378105921,0.5039697542533081,1.899121979243472
+"Charge=medium, Dependents=No, PaperlessBilling=Yes, TechSupport=No",0.06162146812437882,0.5034802784222738,1.8972774750819017
+"Age=30-59, Contract=Month-to-Month, OnlineSecurity=No, PaperlessBilling=Yes",0.07440011358795967,0.5033621517771374,1.896832335455526
+"Age=30-59, Contract=Month-to-Month, TechSupport=No, Tenure=0-12m",0.06843674570495527,0.5031315240083507,1.89596325499776
+"Charge=medium, Dependents=No, OnlineSecurity=No, Payment=Bank Withdrawal",0.05835581428368593,0.5030599755201959,1.8956936370191222
+"Internet=Fiber Optic, Offer=No offer, TechSupport=No",0.08575890955558711,0.5029142381348876,1.8951444511417939
+"OnlineSecurity=No, TechSupport=No, Tenure=0-12m",0.12253301150078091,0.502913752913753,1.8951426226707124
+"Charge=high, Dependents=No, Internet=Fiber Optic, TechSupport=No",0.08093142126934545,0.5026455026455027,1.8941317683960808
+"Age=30-59, Internet=Fiber Optic, PaperlessBilling=Yes, TechSupport=No",0.054806190543802355,0.5026041666666666,1.8939760009809163
+"Charge=medium, Dependents=No, Payment=Bank Withdrawal, TechSupport=No",0.06005963367883004,0.502375296912114,1.89311354529268
+"Age=30-59, Dependents=No, Internet=Fiber Optic, PaperlessBilling=Yes",0.06375124236830895,0.5022371364653243,1.8925929117845257
+"Contract=Month-to-Month, OnlineSecurity=No, Referrals=No",0.14439869373846373,0.5022222222222222,1.8925367100647998
+"Offer=No offer, Referrals=No, TechSupport=No, Tenure=0-12m",0.05764588953570921,0.5018541409147095,1.891149659958426
+"Contract=Month-to-Month, Referrals=No, TechSupport=No",0.14510861848644044,0.5012260912211869,1.8887829644038625
+"Charge=medium, Dependents=No, OnlineSecurity=No, PaperlessBilling=Yes",0.061479483174783474,0.5011574074074074,1.8885241414501714
+"Charge=high, Dependents=No, Internet=Fiber Optic, OnlineSecurity=No",0.08462302995882437,0.5008403361344538,1.887329313747971
+"Age=60+, Dependents=No, OnlineSecurity=No, UnlimitedData=Yes",0.0619054380235695,0.5005740528128588,1.8863258715681992
+"Age=30-59, Dependents=No, Tenure=0-12m",0.07127644469686213,0.5004985044865403,1.8860411808981825
+"Internet=Fiber Optic, Offer=No offer, OnlineSecurity=No, UnlimitedData=Yes",0.0758199630839131,0.5,1.884162653825575
+"Age=30-59, Contract=Month-to-Month, Payment=Bank Withdrawal, UnlimitedData=Yes",0.06815277580576459,0.5,1.884162653825575
