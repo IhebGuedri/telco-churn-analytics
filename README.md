@@ -120,8 +120,3 @@ Five columns of the extended dataset are only known **after** a customer has chu
 (`Satisfaction Score`, `Churn Score`, `Customer Status`, `Churn Category`, `Churn Reason`).
 They are excluded from all models; the churn reasons are used only for descriptive analysis.
 
-## Authors
-
-- Name Surname — class
-- Name Surname — class
-- Name Surname — class
